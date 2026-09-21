@@ -21,7 +21,11 @@ Enquanto os arquivos não existirem, o site mostra um placeholder tracejado no l
 | Arquivo | Onde aparece | Proporção sugerida |
 |---|---|---|
 | `assets/img/maria-vitoria-hero.jpg` | Topo, foto principal | vertical, ~4:4.7 (ex.: 900×1060) |
+| `assets/img/uroterapia-atendimento.jpg` | Seção "Uroterapia" | horizontal, ~4:3.4 (ex.: 1000×850) |
 | `assets/img/maria-vitoria-retrato.jpg` | Seção "Quem sou" | vertical, ~4:4.8 (ex.: 800×960) |
+
+A logo ainda não existe. Quando ela for definida, entra no `index.html` dentro de `.marca`,
+logo antes do `.marca__txt` (o comentário `ESPAÇO DA LOGO` marca o lugar).
 
 ## O que ainda precisa ser preenchido
 

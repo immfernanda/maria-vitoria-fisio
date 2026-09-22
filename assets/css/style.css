@@ -12,6 +12,8 @@
   --terra:      #C2522A;
   --creme:      #FFF9F0;
   --creme-2:    #FDF1DF;
+  --creme-3:    #F8E5C4;
+  --creme-3b:   #F3DCB4;
   --papel:      #FFFFFF;
   --tinta:      #241B12;
   --tinta-2:    #6B5B4B;
@@ -186,6 +188,10 @@ p:last-child{margin-bottom:0}
   padding:0 .06em;
 }
 .lead{font-size:clamp(1.02rem,1.5vw,1.16rem);color:var(--tinta-2);max-width:33em;margin-top:26px}
+.lead--nota{
+  font-size:1rem;color:var(--tinta);font-weight:500;
+  border-left:3px solid var(--sol);padding-left:16px;margin-top:22px;
+}
 .hero__acoes{display:flex;flex-wrap:wrap;gap:14px;margin-top:34px}
 
 .hero__foto{position:relative;justify-self:end;width:100%;max-width:470px}
@@ -200,8 +206,15 @@ p:last-child{margin-bottom:0}
   background:var(--sol-vapor);border-radius:22px;z-index:0;
 }
 
+/* A faixa branca fica apoiada por cima da emenda entre a primeira
+   e a segunda dobra: metade no creme do topo, metade na dobra seguinte. */
+.faixa{
+  padding:clamp(38px,5vw,60px) 0;
+  background:linear-gradient(var(--creme) 0 50%,var(--creme-2) 50% 100%);
+}
+
 .fita{
-  list-style:none;margin:clamp(40px,5vw,64px) 0 0;padding:26px 8px;
+  list-style:none;margin:0;padding:26px 8px;
   background:var(--papel);border:1px solid var(--linha);border-radius:var(--raio);
   box-shadow:var(--sombra);
   display:grid;grid-template-columns:repeat(3,1fr);
@@ -213,8 +226,7 @@ p:last-child{margin-bottom:0}
 
 /* ---------------- 2. Quando procurar ---------------- */
 .sinais{
-  margin-top:clamp(64px,8vw,104px);
-  padding:clamp(56px,7vw,92px) 0;
+  padding:clamp(40px,5vw,64px) 0 clamp(56px,7vw,92px);
   background:var(--creme-2);
 }
 .sinais__grid{display:grid;grid-template-columns:.86fr 1.14fr;gap:clamp(32px,5vw,72px)}
@@ -223,18 +235,19 @@ p:last-child{margin-bottom:0}
 .lista-sinais{
   list-style:none;margin:0;padding:0;
   display:grid;grid-template-columns:1fr 1fr;gap:1px;
-  background:var(--linha);border:1px solid var(--linha);border-radius:var(--raio);overflow:hidden;
+  background:rgba(36,27,18,.14);
+  border:1px solid rgba(36,27,18,.14);border-radius:var(--raio);overflow:hidden;
 }
 .lista-sinais li{
   display:flex;gap:14px;align-items:flex-start;
-  background:var(--creme);padding:20px 22px;
+  background:var(--creme-3);padding:20px 22px;
   font-size:.96rem;line-height:1.5;
   transition:background-color .2s ease;
 }
-.lista-sinais li:hover{background:var(--papel)}
+.lista-sinais li:hover{background:var(--creme-3b)}
 .lista-sinais span{
   font-family:"Fraunces",serif;font-weight:600;font-size:.88rem;
-  color:var(--sol-forte);flex:none;padding-top:2px;
+  color:var(--terra);flex:none;padding-top:2px;
 }
 
 /* ---------------- 3. Atendimentos ---------------- */
@@ -257,20 +270,10 @@ p:last-child{margin-bottom:0}
 
 /* ---------------- 4. Uroterapia ---------------- */
 .uro{padding:clamp(56px,7vw,92px) 0;background:var(--papel);border-block:1px solid var(--linha)}
-.uro__topo{
-  display:grid;grid-template-columns:1.15fr .85fr;
-  gap:clamp(32px,5vw,72px);align-items:center;
-  margin-bottom:clamp(40px,5vw,64px);
-}
+.uro__txt{max-width:760px;margin-bottom:clamp(40px,5vw,60px)}
 .uro__txt h2{margin-bottom:20px}
 .uro__txt p:not(.destaque){color:var(--tinta-2)}
 .uro__txt .destaque{margin-bottom:20px}
-.uro__foto{position:relative;padding:22px 22px 0 0}
-.uro__foto::before{
-  content:"";position:absolute;right:0;top:0;width:70%;height:64%;
-  background:var(--sol-vapor);border-radius:var(--raio);
-}
-.uro__foto .foto{aspect-ratio:4/3.4}
 
 .uro__modos{display:grid;grid-template-columns:1fr 1fr;gap:20px}
 .modo{
@@ -317,7 +320,7 @@ p:last-child{margin-bottom:0}
 /* Linha do tempo */
 .linha-tempo{
   list-style:none;margin:0;padding:0;
-  display:grid;grid-template-columns:repeat(4,1fr);gap:26px;
+  display:grid;grid-template-columns:repeat(3,1fr);gap:34px 26px;
 }
 .linha-tempo li{position:relative;padding-top:26px;border-top:2px solid var(--linha)}
 .linha-tempo li::before{
@@ -373,7 +376,7 @@ p:last-child{margin-bottom:0}
    na dobra creme das dúvidas, a de baixo já é o branco do rodapé. */
 .cta{
   padding:clamp(54px,7vw,86px) 0;
-  background:linear-gradient(var(--creme-2) 0 50%,var(--papel) 50% 100%);
+  background:linear-gradient(var(--creme-2) 0 68%,var(--papel) 68% 100%);
 }
 .cta__int{
   background:var(--sol);border-radius:28px;
@@ -386,20 +389,17 @@ p:last-child{margin-bottom:0}
 .cta p{color:#4a3306;max-width:46ch;margin:0}
 
 /* ---------------- Rodapé ---------------- */
-.rodape{background:var(--papel);padding:clamp(40px,5vw,60px) 0 28px}
-.rodape__grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:36px}
-.rodape__marca strong{font-family:"Fraunces",serif;font-size:1.18rem;font-weight:600}
-.rodape__crefito{font-size:.78rem;letter-spacing:.09em;text-transform:uppercase;color:var(--tinta-2);margin-top:10px}
-.rodape h3{font-size:.76rem;letter-spacing:.14em;text-transform:uppercase;color:var(--terra);margin-bottom:16px;font-family:"Figtree",sans-serif;font-weight:600}
-.rodape ul{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:9px}
-.rodape li,.rodape p{font-size:.93rem;color:var(--tinta-2)}
-.rodape a{text-decoration:none;transition:color .18s ease}
-.rodape a:hover{color:var(--terra)}
-.rodape__base{
-  margin-top:44px;padding-top:22px;border-top:1px solid var(--linha);
-  display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap;
+.rodape{background:var(--papel);padding:clamp(36px,5vw,56px) 0 clamp(36px,5vw,52px)}
+.rodape__int{
+  display:flex;align-items:baseline;justify-content:space-between;
+  gap:16px;flex-wrap:wrap;
+  padding-top:26px;border-top:1px solid var(--linha);
 }
-.rodape__base p{font-size:.82rem;margin:0}
+.rodape__nome{font-family:"Fraunces",serif;font-size:1.2rem;font-weight:600;margin:0}
+.rodape__crefito{
+  font-size:.78rem;letter-spacing:.1em;text-transform:uppercase;
+  color:var(--tinta-2);margin:0;
+}
 
 /* ---------------- WhatsApp flutuante ---------------- */
 .zap{
@@ -422,12 +422,11 @@ p:last-child{margin-bottom:0}
   .menu-btn{display:flex}
   .hero__grid{grid-template-columns:1fr;gap:44px}
   .hero__foto{justify-self:start;max-width:420px}
-  .sinais__grid,.faq__grid,.sobre__grid,.uro__topo{grid-template-columns:1fr}
+  .sinais__grid,.faq__grid,.sobre__grid{grid-template-columns:1fr}
   .cards{grid-template-columns:repeat(2,1fr)}
   .uro__modos{grid-template-columns:1fr}
-  .linha-tempo{grid-template-columns:repeat(2,1fr);gap:32px}
-  .rodape__grid{grid-template-columns:1fr 1fr}
-  .sobre__foto,.uro__foto{max-width:420px}
+  .linha-tempo{grid-template-columns:repeat(2,1fr);gap:32px 26px}
+  .sobre__foto{max-width:420px}
 }
 
 @media (max-width:720px){
@@ -442,7 +441,7 @@ p:last-child{margin-bottom:0}
   .linha-tempo li:last-child{padding-bottom:0}
   .linha-tempo li::before{top:4px;left:-7px}
   .cta__int{flex-direction:column;align-items:flex-start}
-  .rodape__grid{grid-template-columns:1fr;gap:32px}
+  .rodape__int{flex-direction:column;align-items:flex-start;gap:8px}
   .hero__acoes .btn{flex:1 1 100%}
   .modo{padding:28px 24px}
   .zap{width:52px;height:52px;right:16px;bottom:16px}

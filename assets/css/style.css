@@ -108,6 +108,7 @@ p:last-child{margin-bottom:0}
 .topo__int{display:flex;align-items:center;gap:28px;min-height:76px}
 
 .marca{display:flex;align-items:center;gap:12px;text-decoration:none;margin-right:auto}
+.marca__sol{width:36px;height:36px;color:var(--sol);flex:none}
 .marca__txt{display:flex;flex-direction:column;line-height:1.2}
 .marca__txt strong{font-family:"Fraunces",serif;font-weight:600;font-size:1.16rem;letter-spacing:-.015em}
 .marca__txt small{font-size:.7rem;letter-spacing:.11em;text-transform:uppercase;color:var(--tinta-2)}
@@ -367,10 +368,16 @@ p:last-child{margin-bottom:0}
 }
 .faq__lista details[open]>div>p{padding-bottom:22px}
 
-/* ---------------- Contato ---------------- */
-.cta{padding:clamp(56px,7vw,92px) 0}
+/* ---------------- Contato ----------------
+   O bloco amarelo fica montado em cima da emenda: a metade de cima cai
+   na dobra creme das dúvidas, a de baixo já é o branco do rodapé. */
+.cta{
+  padding:clamp(54px,7vw,86px) 0;
+  background:linear-gradient(var(--creme-2) 0 50%,var(--papel) 50% 100%);
+}
 .cta__int{
   background:var(--sol);border-radius:28px;
+  box-shadow:0 24px 50px -30px rgba(120,80,10,.6);
   padding:clamp(38px,5vw,56px) clamp(28px,5vw,56px);
   display:flex;align-items:center;gap:clamp(24px,4vw,48px);flex-wrap:wrap;
 }
@@ -379,7 +386,7 @@ p:last-child{margin-bottom:0}
 .cta p{color:#4a3306;max-width:46ch;margin:0}
 
 /* ---------------- Rodapé ---------------- */
-.rodape{background:var(--creme-2);border-top:1px solid var(--linha);padding:clamp(48px,6vw,72px) 0 28px}
+.rodape{background:var(--papel);padding:clamp(40px,5vw,60px) 0 28px}
 .rodape__grid{display:grid;grid-template-columns:1.4fr 1fr 1fr 1fr;gap:36px}
 .rodape__marca strong{font-family:"Fraunces",serif;font-size:1.18rem;font-weight:600}
 .rodape__crefito{font-size:.78rem;letter-spacing:.09em;text-transform:uppercase;color:var(--tinta-2);margin-top:10px}

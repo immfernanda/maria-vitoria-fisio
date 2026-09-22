@@ -110,7 +110,7 @@ p:last-child{margin-bottom:0}
 .topo__int{display:flex;align-items:center;gap:28px;min-height:76px}
 
 .marca{display:flex;align-items:center;gap:12px;text-decoration:none;margin-right:auto}
-.marca__sol{width:36px;height:36px;color:var(--sol);flex:none}
+.marca__sol{width:46px;height:46px;color:var(--sol);flex:none}
 .marca__txt{display:flex;flex-direction:column;line-height:1.2}
 .marca__txt strong{font-family:"Fraunces",serif;font-weight:600;font-size:1.16rem;letter-spacing:-.015em}
 .marca__txt small{font-size:.7rem;letter-spacing:.11em;text-transform:uppercase;color:var(--tinta-2)}
@@ -240,11 +240,11 @@ p:last-child{margin-bottom:0}
 }
 .lista-sinais li{
   display:flex;gap:14px;align-items:flex-start;
-  background:var(--creme-3);padding:20px 22px;
+  background:var(--creme);padding:20px 22px;
   font-size:.96rem;line-height:1.5;
   transition:background-color .2s ease;
 }
-.lista-sinais li:hover{background:var(--creme-3b)}
+.lista-sinais li:hover{background:var(--creme-3)}
 .lista-sinais span{
   font-family:"Fraunces",serif;font-weight:600;font-size:.88rem;
   color:var(--terra);flex:none;padding-top:2px;
@@ -269,7 +269,31 @@ p:last-child{margin-bottom:0}
 .card p{font-size:.95rem;color:var(--tinta-2);line-height:1.62}
 
 /* ---------------- 4. Uroterapia ---------------- */
-.uro{padding:clamp(56px,7vw,92px) 0;background:var(--papel);border-block:1px solid var(--linha)}
+/* ---------------- Marco (bloco amarelo do meio) ----------------
+   Mesmo princípio do bloco de contato: fica apoiado por cima da emenda
+   entre "O que eu trato" e "Uroterapia", puxado para a dobra de cima. */
+.marco{
+  padding:clamp(48px,6vw,78px) 0;
+  background:linear-gradient(var(--creme) 0 68%,var(--papel) 68% 100%);
+}
+.marco__int{
+  position:relative;overflow:hidden;
+  background:var(--sol);border-radius:28px;
+  padding:clamp(34px,4.5vw,50px) clamp(28px,5vw,52px);
+  box-shadow:0 24px 50px -30px rgba(120,80,10,.6);
+  display:flex;align-items:center;gap:clamp(20px,3vw,40px);
+}
+.marco__sol{width:clamp(64px,9vw,104px);height:auto;color:#fff;opacity:.55;flex:none}
+.marco__txt{position:relative;z-index:1}
+.marco__olho{
+  font-size:.74rem;font-weight:600;letter-spacing:.14em;text-transform:uppercase;
+  color:#6b4703;margin:0 0 10px;
+}
+.marco h2{font-size:clamp(1.5rem,2.6vw,2.05rem);margin-bottom:12px}
+.marco p:not(.marco__olho){color:#4a3306;max-width:62ch;margin:0}
+
+/* ---------------- 4. Uroterapia ---------------- */
+.uro{padding:clamp(56px,7vw,92px) 0;background:var(--papel);border-bottom:1px solid var(--linha)}
 .uro__txt{max-width:760px;margin-bottom:clamp(40px,5vw,60px)}
 .uro__txt h2{margin-bottom:20px}
 .uro__txt p:not(.destaque){color:var(--tinta-2)}
@@ -379,22 +403,30 @@ p:last-child{margin-bottom:0}
   background:linear-gradient(var(--creme-2) 0 68%,var(--papel) 68% 100%);
 }
 .cta__int{
+  position:relative;overflow:hidden;
   background:var(--sol);border-radius:28px;
   box-shadow:0 24px 50px -30px rgba(120,80,10,.6);
   padding:clamp(38px,5vw,56px) clamp(28px,5vw,56px);
   display:flex;align-items:center;gap:clamp(24px,4vw,48px);flex-wrap:wrap;
 }
-.cta__txt{flex:1 1 380px}
+.cta__sol{
+  position:absolute;right:-26px;top:-30px;width:170px;height:auto;
+  color:#fff;opacity:.3;pointer-events:none;
+}
+.cta__txt{flex:1 1 380px;position:relative;z-index:1}
+.cta .btn{position:relative;z-index:1}
 .cta h2{margin-bottom:12px}
 .cta p{color:#4a3306;max-width:46ch;margin:0}
 
 /* ---------------- Rodapé ---------------- */
 .rodape{background:var(--papel);padding:clamp(36px,5vw,56px) 0 clamp(36px,5vw,52px)}
 .rodape__int{
-  display:flex;align-items:baseline;justify-content:space-between;
+  display:flex;align-items:center;justify-content:space-between;
   gap:16px;flex-wrap:wrap;
   padding-top:26px;border-top:1px solid var(--linha);
 }
+.rodape__marca{display:flex;align-items:center;gap:12px}
+.rodape__sol{width:40px;height:40px;color:var(--sol);flex:none}
 .rodape__nome{font-family:"Fraunces",serif;font-size:1.2rem;font-weight:600;margin:0}
 .rodape__crefito{
   font-size:.78rem;letter-spacing:.1em;text-transform:uppercase;
@@ -441,6 +473,8 @@ p:last-child{margin-bottom:0}
   .linha-tempo li:last-child{padding-bottom:0}
   .linha-tempo li::before{top:4px;left:-7px}
   .cta__int{flex-direction:column;align-items:flex-start}
+  .marco__int{flex-direction:column;align-items:flex-start;gap:18px}
+  .marco__sol{width:56px}
   .rodape__int{flex-direction:column;align-items:flex-start;gap:8px}
   .hero__acoes .btn{flex:1 1 100%}
   .modo{padding:28px 24px}

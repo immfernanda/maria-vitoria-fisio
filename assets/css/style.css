@@ -110,7 +110,9 @@ p:last-child{margin-bottom:0}
 .topo__int{display:flex;align-items:center;gap:28px;min-height:76px}
 
 .marca{display:flex;align-items:center;gap:12px;text-decoration:none;margin-right:auto}
-.marca__sol{width:46px;height:46px;color:var(--sol);flex:none}
+.marca__sol{width:46px;height:46px;color:var(--sol);flex:none;object-fit:contain}
+/* Quando a logo em arquivo entra, os sóis decorativos saem de cena */
+.tem-logo .marco__sol,.tem-logo .cta__sol{display:none}
 .marca__txt{display:flex;flex-direction:column;line-height:1.2}
 .marca__txt strong{font-family:"Fraunces",serif;font-weight:600;font-size:1.16rem;letter-spacing:-.015em}
 .marca__txt small{font-size:.7rem;letter-spacing:.11em;text-transform:uppercase;color:var(--tinta-2)}
@@ -426,7 +428,7 @@ p:last-child{margin-bottom:0}
   padding-top:26px;border-top:1px solid var(--linha);
 }
 .rodape__marca{display:flex;align-items:center;gap:12px}
-.rodape__sol{width:40px;height:40px;color:var(--sol);flex:none}
+.rodape__sol{width:40px;height:40px;color:var(--sol);flex:none;object-fit:contain}
 .rodape__nome{font-family:"Fraunces",serif;font-size:1.2rem;font-weight:600;margin:0}
 .rodape__crefito{
   font-size:.78rem;letter-spacing:.1em;text-transform:uppercase;

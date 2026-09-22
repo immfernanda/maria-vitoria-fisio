@@ -48,6 +48,34 @@
     window.addEventListener('scroll', marcarTopo, { passive: true });
   }
 
+  /* ---- Logo da Maria Vitória ----
+     Se existir um arquivo em assets/img/logo-sol.(svg|png), ele entra no lugar
+     do sol desenhado no cabeçalho e no rodapé, e os sóis decorativos saem.
+     Basta jogar o arquivo na pasta: não precisa mexer no código. */
+  (function () {
+    var candidatos = ['assets/img/logo-sol.svg', 'assets/img/logo-sol.png'];
+    var alvos = document.querySelectorAll('[data-logo]');
+    if (!alvos.length) return;
+
+    function tenta(i) {
+      if (i >= candidatos.length) return;
+      var teste = new Image();
+      teste.onload = function () {
+        alvos.forEach(function (el) {
+          var img = document.createElement('img');
+          img.src = candidatos[i];
+          img.alt = '';
+          img.className = el.getAttribute('class');
+          el.parentNode.replaceChild(img, el);
+        });
+        document.body.classList.add('tem-logo');
+      };
+      teste.onerror = function () { tenta(i + 1); };
+      teste.src = candidatos[i];
+    }
+    tenta(0);
+  })();
+
   /* ---- Fotos que ainda não existem viram placeholder ---- */
   document.querySelectorAll('.foto[style*="background-image"]').forEach(function (el) {
     var m = /url\((['"]?)(.*?)\1\)/.exec(el.getAttribute('style') || '');

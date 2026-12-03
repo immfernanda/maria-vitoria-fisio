@@ -7,8 +7,7 @@ SINAIS = [
     "Escapes de xixi durante o dia",
     "Segura até o último minuto",
     "Intestino preso ou com dor",
-    "Infecção urinária que volta",
-    "Medo de dormir fora de casa",
+    "Infecção urinária de repetição",
 ]
 
 def svg(W, xL, xR, y0, gap, A, meias, larg, fonte, classe):

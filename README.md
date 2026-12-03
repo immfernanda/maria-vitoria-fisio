@@ -12,7 +12,9 @@ assets/
   css/style.css
   js/main.js
   img/
-    maria-vitoria-hero.jpg      (topo)
+    maria-vitoria-hero.jpg      (foto original do topo)
+    maria-vitoria-recorte.webp  (a mesma foto sem o fundo branco, usada no topo)
+    gota.webp                   (a Gota, mascote do app Gota, como apoio nos cartões)
     maria-vitoria-retrato.jpg   (Quem sou)
     coluna.webp                 (desenho da coluna, fonte da máscara embutida no CSS)
     favicon.svg
@@ -30,6 +32,7 @@ Marcado com `<!-- EDITAR: ... -->` no `index.html`:
 - **CREFITO** — número real, na seção "Quem sou" e no rodapé.
 - **Cursos de atualização** — a linha do tempo diz "cinco cursos" de forma genérica. Quando os
   certificados estiverem em mão, listar nome e ano de cada um.
+- **Serviços do topo** — a lista diz "Uroterapia em grupo"; confirmar com a Maria Vitória.
 - **Textos da seção "Quem sou"** — precisam de aprovação da Maria Vitória antes do envio.
 - **`<meta name="robots" content="noindex, nofollow">`** — tirar quando os dados reais entrarem,
   hoje ele impede o Google de indexar a versão de rascunho.

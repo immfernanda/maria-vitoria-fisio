@@ -69,6 +69,14 @@
   /* ---- Cartões que viram ----
      No mouse viram no hover (CSS). No toque e no teclado, viram com clique, Enter ou espaço. */
   document.querySelectorAll('.giro').forEach(function (cartao) {
+    /* O desenho da frente se repete, apagado, atrás do texto do verso */
+    var arte = cartao.querySelector('.giro__arte');
+    var verso = cartao.querySelector('.giro__verso');
+    if (arte && verso) {
+      var marca = arte.cloneNode(true);
+      marca.setAttribute('class', 'giro__marca');
+      verso.insertBefore(marca, verso.firstChild);
+    }
     var vira = function () {
       var virado = cartao.classList.toggle('virado');
       cartao.setAttribute('aria-pressed', String(virado));

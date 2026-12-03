@@ -48,6 +48,49 @@
     window.addEventListener('scroll', marcarTopo, { passive: true });
   }
 
+  /* ---- Coluna que acompanha a leitura ----
+     --p vai de 0 a 1 conforme a página desce: a coluna se preenche de cima para baixo. */
+  var coluna = document.querySelector('.coluna');
+  if (coluna) {
+    var agendado = false;
+    var atualizaColuna = function () {
+      agendado = false;
+      var total = document.documentElement.scrollHeight - window.innerHeight;
+      var p = total > 0 ? Math.min(1, Math.max(0, window.scrollY / total)) : 0;
+      coluna.style.setProperty('--p', p.toFixed(4));
+    };
+    atualizaColuna();
+    window.addEventListener('scroll', function () {
+      if (!agendado) { agendado = true; requestAnimationFrame(atualizaColuna); }
+    }, { passive: true });
+    window.addEventListener('resize', atualizaColuna);
+  }
+
+  /* ---- Cartões que viram ----
+     No mouse viram no hover depois de um instante (CSS) e também com clique, que deixa o cartão virado. No toque e no teclado, viram com clique, Enter ou espaço. */
+  document.querySelectorAll('.giro').forEach(function (cartao) {
+    /* O desenho da frente se repete, apagado, atrás do texto do verso */
+    var arte = cartao.querySelector('.giro__arte');
+    var verso = cartao.querySelector('.giro__verso');
+    if (arte && verso) {
+      var marca = arte.cloneNode(true);
+      marca.setAttribute('class', 'giro__marca');
+      verso.insertBefore(marca, verso.firstChild);
+    }
+    var vira = function () {
+      var virado = cartao.classList.toggle('virado');
+      cartao.setAttribute('aria-pressed', String(virado));
+    };
+    cartao.setAttribute('role', 'button');
+    cartao.setAttribute('aria-pressed', 'false');
+    cartao.addEventListener('click', function () {
+      vira();
+    });
+    cartao.addEventListener('keydown', function (e) {
+      if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); vira(); }
+    });
+  });
+
   /* ---- Logo da Maria Vitória ----
      Se existir um arquivo em assets/img/logo-sol.(svg|png), ele entra no lugar
      do sol desenhado no cabeçalho e no rodapé, e os sóis decorativos saem.

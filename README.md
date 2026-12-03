@@ -16,7 +16,7 @@ assets/
     maria-vitoria-recorte.webp  (a mesma foto sem o fundo branco, usada no topo)
     gota.webp, gota-acenando.webp, gota-triste.webp  (o Gota, mascote do app, na seção "Conheça o Gota")
     gota-bexiga.webp, gota-bexiga-cheia.webp         (bexigas do app Gota; a cheia vai no cartão de incontinência)
-    card-enurese.webp, card-infeccao.webp            (bexiga do Gota dormindo e doente, montadas para os cartões)
+    card-enurese.webp, card-infeccao.webp, card-constipacao.webp  (gotinha de xixi dormindo, bexiga doente e intestino preso, nos cartões)
 tools/estrada.py                (gera o caminho ondulado dos sinais)
     maria-vitoria-retrato.jpg   (Quem sou)
     coluna.webp                 (desenho da coluna, fonte da máscara embutida no CSS)

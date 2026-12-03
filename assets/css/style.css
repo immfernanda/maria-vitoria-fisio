@@ -165,8 +165,8 @@ p:last-child{margin-bottom:0}
 }
 .btn--vidro:hover{background:var(--vidro-forte);transform:translateY(-2px)}
 
-.btn--escuro{background:var(--tinta);color:var(--creme);box-shadow:inset 0 1px 0 rgba(255,255,255,.12),0 14px 28px -14px rgba(36,27,18,.8)}
-.btn--escuro:hover{background:#3a2c1e;transform:translateY(-2px)}
+.btn--escuro{background:linear-gradient(180deg,#B8693A,#9E5428);color:#FFF6EA;box-shadow:inset 0 1px 0 rgba(255,255,255,.25),0 14px 28px -14px rgba(110,50,15,.75)}
+.btn--escuro:hover{background:linear-gradient(180deg,#C27341,#A85B2D);transform:translateY(-2px)}
 
 /* ---------------- Cabeçalho em vidro, flutuando ---------------- */
 .topo{
@@ -426,6 +426,7 @@ section{position:relative}
 }
 .giro__arte--img{position:relative;display:grid;place-items:center}
 .giro__arte--img img{width:auto;height:100%;max-width:100%;max-height:100%;object-fit:contain}
+.giro__arte--menor img{max-height:76%;max-width:80%}
 .giro__escudo{position:absolute;right:12%;bottom:12%;width:24%;height:auto}
 .giro__marca img{width:100%;height:auto}
 .giro__marca .giro__escudo{display:none}

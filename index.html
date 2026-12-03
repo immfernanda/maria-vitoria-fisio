@@ -14,35 +14,56 @@
 <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500;9..144,600;9..144,700&family=Figtree:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400..700;1,9..144,400..600&family=Figtree:wght@400;500;600;700&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="assets/css/style.css">
 </head>
 <body>
 
+<!-- Desenhos reaproveitados pela página -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
+  <symbol id="sol" viewBox="0 0 64 64">
+    <g fill="none" stroke="currentColor" stroke-linecap="round">
+      <path stroke-width="3.2" d="M33.2 32A1.9 1.9 0 0 1 32 34.6 3.3 3.3 0 0 1 28 32 4.7 4.7 0 0 1 32 26.6 6.1 6.1 0 0 1 38.9 32 7.6 7.6 0 0 1 32 40.3 9 9 0 0 1 22.3 32 10.4 10.4 0 0 1 32 20.9 11.8 11.8 0 0 1 44.5 32"/>
+      <path stroke-width="4.2" d="M32.6 16 32.9 7"/>
+      <path stroke-width="3.6" d="M41 17.6 45 11.2"/>
+      <path stroke-width="4.4" d="M46.6 24.3 55 19.8"/>
+      <path stroke-width="3.8" d="M49 32.6 57 32.9"/>
+      <path stroke-width="4" d="M45.6 40.5 52.4 44.7"/>
+      <path stroke-width="3.5" d="M40 47 44.2 55"/>
+      <path stroke-width="4.3" d="M31.4 48.5 31.1 57"/>
+      <path stroke-width="3.7" d="M23 46.4 19 52.8"/>
+      <path stroke-width="4.1" d="M17.9 39.5 9 44.2"/>
+      <path stroke-width="3.9" d="M15 31.4 7 31.1"/>
+      <path stroke-width="4.4" d="M18 23.3 11.7 19.3"/>
+      <path stroke-width="3.4" d="M24 17 20 9.5"/>
+    </g>
+  </symbol>
+  <symbol id="virar" viewBox="0 0 24 24">
+    <g fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M20 11a8 8 0 0 0-14.6-4.5L4 8"/><path d="M4 3v5h5"/>
+      <path d="M4 13a8 8 0 0 0 14.6 4.5L20 16"/><path d="M20 21v-5h-5"/>
+    </g>
+  </symbol>
+  <symbol id="zap" viewBox="0 0 24 24">
+    <path fill="currentColor" d="M12.04 2c-5.46 0-9.9 4.44-9.9 9.9 0 1.75.46 3.45 1.32 4.95L2 22l5.3-1.38a9.87 9.87 0 0 0 4.74 1.21h.01c5.46 0 9.9-4.44 9.9-9.9 0-2.64-1.03-5.13-2.9-7A9.82 9.82 0 0 0 12.04 2Zm0 18.02h-.01a8.2 8.2 0 0 1-4.18-1.15l-.3-.18-3.11.82.83-3.04-.2-.31a8.21 8.21 0 0 1-1.26-4.37c0-4.54 3.7-8.23 8.24-8.23 2.2 0 4.27.86 5.82 2.42a8.18 8.18 0 0 1 2.41 5.82c0 4.54-3.69 8.22-8.24 8.22Zm4.52-6.16c-.25-.12-1.47-.72-1.69-.81-.23-.08-.39-.12-.56.13-.16.24-.64.8-.78.97-.15.16-.29.18-.53.06-.25-.12-1.05-.39-1.99-1.23-.74-.66-1.23-1.47-1.38-1.72-.14-.25-.01-.38.11-.5.11-.11.25-.29.37-.43.13-.15.17-.25.25-.41.08-.17.04-.31-.02-.43-.06-.12-.56-1.34-.76-1.84-.2-.48-.4-.42-.56-.43h-.48c-.16 0-.43.06-.65.31-.22.25-.85.84-.85 2.05s.87 2.37.99 2.53c.12.16 1.71 2.61 4.15 3.66.58.25 1.03.4 1.38.51.58.19 1.11.16 1.53.1.47-.07 1.47-.6 1.67-1.18.21-.58.21-1.07.15-1.18-.06-.11-.22-.17-.47-.29Z"/>
+  </symbol>
+</svg>
+
 <a class="pula" href="#conteudo">Pular para o conteúdo</a>
 
+<!-- A coluna que desce pelo canto esquerdo acompanhando a leitura (desenho enviado, recolorido) -->
+<div class="coluna" aria-hidden="true">
+  <div class="coluna__trilho"></div>
+  <div class="coluna__cheia"></div>
+  <span class="coluna__ponto"></span>
+</div>
+
 <!-- ===================== CABEÇALHO ===================== -->
-<!-- ESPAÇO DA LOGO: quando a logo definitiva estiver pronta, substitui o svg .marca__sol -->
+<!-- ESPAÇO DA LOGO: quando a logo definitiva estiver pronta, entra em assets/img/logo-sol.svg (ou .png) -->
 <header class="topo" id="topo">
-  <div class="wrap topo__int">
+  <div class="topo__barra">
     <a class="marca" href="#topo" aria-label="Maria Vitória, início">
-      <svg class="marca__sol" data-logo viewBox="0 0 64 64" aria-hidden="true" focusable="false">
-        <g fill="none" stroke="currentColor" stroke-linecap="round">
-          <path stroke-width="3.2" d="M33.2 32A1.9 1.9 0 0 1 32 34.6 3.3 3.3 0 0 1 28 32 4.7 4.7 0 0 1 32 26.6 6.1 6.1 0 0 1 38.9 32 7.6 7.6 0 0 1 32 40.3 9 9 0 0 1 22.3 32 10.4 10.4 0 0 1 32 20.9 11.8 11.8 0 0 1 44.5 32"/>
-          <path stroke-width="4.2" d="M32.6 16 32.9 7"/>
-          <path stroke-width="3.6" d="M41 17.6 45 11.2"/>
-          <path stroke-width="4.4" d="M46.6 24.3 55 19.8"/>
-          <path stroke-width="3.8" d="M49 32.6 57 32.9"/>
-          <path stroke-width="4" d="M45.6 40.5 52.4 44.7"/>
-          <path stroke-width="3.5" d="M40 47 44.2 55"/>
-          <path stroke-width="4.3" d="M31.4 48.5 31.1 57"/>
-          <path stroke-width="3.7" d="M23 46.4 19 52.8"/>
-          <path stroke-width="4.1" d="M17.9 39.5 9 44.2"/>
-          <path stroke-width="3.9" d="M15 31.4 7 31.1"/>
-          <path stroke-width="4.4" d="M18 23.3 11.7 19.3"/>
-          <path stroke-width="3.4" d="M24 17 20 9.5"/>
-        </g>
-      </svg>
+      <svg class="marca__sol" data-logo aria-hidden="true" focusable="false"><use href="#sol"/></svg>
       <span class="marca__txt">
         <strong>Maria Vitória</strong>
         <small>Fisioterapia Pélvica Infantil</small>
@@ -50,7 +71,7 @@
     </a>
 
     <nav class="nav" aria-label="Navegação principal">
-      <a href="#sinais">Atuação</a>
+      <a href="#sinais">Sinais</a>
       <a href="#atendimentos">O que eu trato</a>
       <a href="#uroterapia">Uroterapia</a>
       <a href="#sobre">Quem sou</a>
@@ -66,7 +87,7 @@
   </div>
 
   <div class="nav-mobile" id="nav-mobile" hidden>
-    <a href="#sinais">Atuação</a>
+    <a href="#sinais">Sinais</a>
     <a href="#atendimentos">O que eu trato</a>
     <a href="#uroterapia">Uroterapia</a>
     <a href="#sobre">Quem sou</a>
@@ -79,65 +100,58 @@
 
 <!-- ===================== 1. TOPO ===================== -->
 <section class="hero">
+  <span class="bolha bolha--a" aria-hidden="true"></span>
+  <span class="bolha bolha--b" aria-hidden="true"></span>
+
   <div class="wrap hero__grid">
     <div class="hero__txt reveal">
-      <h1>Fisioterapeuta pélvica com atuação em <em>uropediatria</em>.</h1>
+      <p class="selo-vidro"><span class="selo-vidro__ponto"></span>Uropediatria · Nefrokids desde 2023</p>
+      <h1>Fisioterapia pélvica feita no <em>tempo da criança</em>.</h1>
       <p class="lead">
-        Sou especializada em fisioterapia pélvica infantil. Atendo crianças e adolescentes de
-        1 ano e meio a 18 anos com disfunções do trato urinário e gastrointestinal, com
-        uroterapia individualizada, biofeedback e neuromodulação.
-      </p>
-      <p class="lead lead--nota">
-        Desde junho de 2023 atuo na Nefrokids, onde reinstaurei o programa de uroterapia.
+        Cuido de crianças e adolescentes de 1 ano e meio a 18 anos com disfunções do trato
+        urinário e intestinal.
       </p>
       <div class="hero__acoes">
-        <a class="btn btn--sol btn--g" href="https://wa.me/5500000000000" target="_blank" rel="noopener">Falar comigo</a>
-        <a class="btn btn--linha btn--g" href="#sobre">Ver minha formação</a>
+        <a class="btn btn--sol btn--g" href="https://wa.me/5500000000000" target="_blank" rel="noopener">
+          <svg class="btn__ico" aria-hidden="true"><use href="#zap"/></svg>Falar comigo
+        </a>
+        <a class="btn btn--vidro btn--g" href="#sobre">Ver formação</a>
       </div>
     </div>
 
     <div class="hero__foto reveal">
+      <!-- O caminho que serpenteia atrás da foto lembra o intestino, sem desenhar o órgão -->
+      <svg class="hero__caminho" viewBox="0 0 520 560" aria-hidden="true">
+        <path d="M60 70H360a78 78 0 0 1 0 156H150a78 78 0 0 0 0 156H470" fill="none" stroke-width="64" stroke-linecap="round"/>
+      </svg>
       <div class="foto foto--arco" data-legenda="foto da Maria Vitória"
            style="background-image:url(assets/img/maria-vitoria-hero.jpg);background-position:center 18%"
            role="img" aria-label="Maria Vitória, fisioterapeuta pélvica"></div>
+
+      <p class="flutua flutua--1"><strong>1 ano e meio a 18 anos</strong><span>com indicação médica</span></p>
+      <p class="flutua flutua--2"><strong>Biofeedback</strong><span>e neuromodulação</span></p>
+      <p class="flutua flutua--3"><svg aria-hidden="true"><use href="#sol"/></svg><strong>Uroterapia</strong></p>
     </div>
   </div>
 </section>
 
-<!-- A faixa fica montada na emenda entre a primeira e a segunda dobra -->
-<section class="faixa">
-  <div class="wrap">
-    <ul class="fita" aria-label="Informações rápidas">
-      <li><strong>De 1 ano e meio a 18 anos</strong><span>Atendimento com indicação médica</span></li>
-      <li><strong>Biofeedback e neuromodulação</strong><span>Trato urinário e gastrointestinal</span></li>
-      <li><strong>Uroterapia individualizada</strong><span>Estratégias para o dia a dia da criança</span></li>
-    </ul>
-  </div>
-</section>
-
-<!-- ===================== 2. ATUAÇÃO ===================== -->
+<!-- ===================== 2. SINAIS ===================== -->
 <section class="sinais" id="sinais">
   <div class="wrap sinais__grid">
     <div class="sinais__cab reveal">
-      <p class="secao-olho">Atuação</p>
-      <h2>Sinais que merecem uma avaliação</h2>
-      <p class="secao-lead">
-        Um sinal sozinho nem sempre quer dizer alguma coisa. Quando dois ou três aparecem
-        juntos na rotina da criança, vale marcar uma consulta para investigar.
-      </p>
+      <p class="secao-olho">Quando procurar</p>
+      <h2>Sinais que merecem <em>uma avaliação</em></h2>
+      <p class="secao-lead">Um sinal sozinho nem sempre quer dizer algo. Dois ou três juntos, vale investigar.</p>
     </div>
 
-    <ol class="lista-sinais reveal">
-      <li><span>01</span>Faz xixi na cama depois dos 5 anos</li>
-      <li><span>02</span>Voltou a molhar a cama depois de um tempo seco</li>
-      <li><span>03</span>Fica com a calcinha ou a cueca úmida durante o dia</li>
-      <li><span>04</span>Segura até o último minuto e sai correndo para o banheiro</li>
-      <li><span>05</span>Evacua a cada dois ou três dias, com dor ou muito esforço</li>
-      <li><span>06</span>Suja a roupa íntima com fezes sem perceber</li>
-      <li><span>07</span>Tem infecção urinária que trata e depois volta</li>
-      <li><span>08</span>Vai ao banheiro muitas vezes seguidas, ou passa a tarde toda sem ir</li>
-      <li><span>09</span>Sente dor ou ardência para fazer xixi</li>
-      <li><span>10</span>Evita dormir na casa de amigos com medo de molhar a cama</li>
+    <!-- O caminho dos sinais é a mesma semiótica do intestino: uma estrada que vai e volta -->
+    <ol class="estrada reveal" aria-label="Sinais de alerta">
+      <li><span class="estrada__n">1</span>Xixi na cama depois dos 5 anos</li>
+      <li><span class="estrada__n">2</span>Roupa íntima úmida durante o dia</li>
+      <li><span class="estrada__n">3</span>Segura até o último minuto</li>
+      <li><span class="estrada__n">4</span>Intestino preso ou dor para evacuar</li>
+      <li><span class="estrada__n">5</span>Infecção urinária que sempre volta</li>
+      <li><span class="estrada__n">6</span>Medo de dormir fora de casa</li>
     </ol>
   </div>
 </section>
@@ -147,138 +161,258 @@
   <div class="wrap">
     <div class="secao-cab secao-cab--centro reveal">
       <p class="secao-olho">O que eu trato</p>
-      <h2>Disfunções do trato urinário e gastrointestinal</h2>
-      <p class="secao-lead">
-        Cada caso recebe um plano montado a partir da rotina daquela criança e da família,
-        com as técnicas escolhidas conforme o quadro.
-      </p>
+      <h2>Cada cartão <em>esconde</em> um pouco do cuidado</h2>
+      <p class="secao-lead so-tela-larga">Passe o mouse em cima para virar.</p>
+      <p class="secao-lead so-toque">Toque no cartão para virar e arraste para o lado.</p>
     </div>
 
-    <div class="cards">
-      <article class="card reveal">
-        <h3>Enurese noturna</h3>
-        <p>O xixi na cama durante o sono. A avaliação investiga o que está por trás: capacidade
-        da bexiga, quantidade de líquido à noite, sono, intestino e hábitos do dia.</p>
+    <!-- Para trocar um desenho por foto de banco de imagem: substituir o <svg> de .giro__arte por <img src="..." alt=""> -->
+    <div class="giros">
+
+      <article class="giro reveal" tabindex="0" aria-label="Enurese noturna. Toque para ler mais" style="--fundo:#E9E5F4;--tom:#6E62A8">
+        <div class="giro__int">
+          <div class="giro__face giro__frente">
+            <svg class="giro__arte" viewBox="0 0 200 150" aria-hidden="true">
+              <defs><mask id="m-lua"><rect width="200" height="150" fill="#fff"/><circle cx="130" cy="48" r="36" fill="#000"/></mask></defs>
+              <ellipse cx="100" cy="138" rx="58" ry="6" fill="#3A2A1C" opacity=".07"/>
+              <g fill="#fff"><path d="M40 30l3 7 7 3-7 3-3 7-3-7-7-3 7-3z"/><path d="M168 82l2 5 5 2-5 2-2 5-2-5-5-2 5-2z"/><circle cx="60" cy="58" r="2.4"/><circle cx="160" cy="24" r="2"/></g>
+              <circle cx="106" cy="70" r="46" fill="#F2A81D" mask="url(#m-lua)"/>
+              <path d="M72 86q5 4 10 0M88 90q5 4 10 0" fill="none" stroke="#5A3A12" stroke-width="2.6" stroke-linecap="round"/>
+              <path d="M82 100q4 3 8 0" fill="none" stroke="#5A3A12" stroke-width="2.4" stroke-linecap="round"/>
+              <circle cx="70" cy="96" r="5" fill="#F4A99A" opacity=".8"/><circle cx="102" cy="99" r="5" fill="#F4A99A" opacity=".8"/>
+              <path d="M128 112a14 14 0 0 1 12-16 18 18 0 0 1 33 4 11 11 0 0 1 2 22h-36a11 11 0 0 1-11-10z" fill="#fff"/>
+              <text x="138" y="40" font-family="Fraunces,serif" font-size="16" font-style="italic" fill="#6E62A8">z</text>
+              <text x="150" y="28" font-family="Fraunces,serif" font-size="11" font-style="italic" fill="#6E62A8">z</text>
+            </svg>
+            <h3>Enurese noturna</h3>
+            <span class="giro__dica"><svg aria-hidden="true"><use href="#virar"/></svg>virar</span>
+          </div>
+          <div class="giro__face giro__verso">
+            <h3>Enurese noturna</h3>
+            <p>O xixi na cama durante o sono. Investigo bexiga, líquidos da noite, sono, intestino e hábitos do dia.</p>
+            <span class="giro__tag">Trato urinário</span>
+          </div>
+        </div>
       </article>
 
-      <article class="card reveal">
-        <h3>Incontinência urinária diurna</h3>
-        <p>Escapes de urina durante o dia, vontade que aparece de repente e roupa íntima sempre
-        úmida. O tratamento trabalha o controle da bexiga e a rotina de ir ao banheiro.</p>
+      <article class="giro reveal" tabindex="0" aria-label="Incontinência diurna. Toque para ler mais" style="--fundo:#FFF0D0;--tom:#B77908">
+        <div class="giro__int">
+          <div class="giro__face giro__frente">
+            <svg class="giro__arte" viewBox="0 0 200 150" aria-hidden="true">
+              <ellipse cx="100" cy="140" rx="54" ry="6" fill="#3A2A1C" opacity=".07"/>
+              <g fill="none" stroke="#F4A99A" stroke-width="7" stroke-linecap="round"><path d="M66 50c-12-8-16-22-10-36"/><path d="M134 50c12-8 16-22 10-36"/></g>
+              <path d="M100 30c-30 0-48 22-48 50 0 26 20 44 40 48v8h16v-8c20-4 40-22 40-48 0-28-18-50-48-50z" fill="#F4A99A"/>
+              <path d="M62 66c4-16 18-26 30-26" fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round" opacity=".55"/>
+              <circle cx="86" cy="80" r="4.6" fill="#3A2A1C"/><circle cx="114" cy="80" r="4.6" fill="#3A2A1C"/>
+              <circle cx="87.6" cy="78.4" r="1.4" fill="#fff"/><circle cx="115.6" cy="78.4" r="1.4" fill="#fff"/>
+              <path d="M92 93q8 7 16 0" fill="none" stroke="#3A2A1C" stroke-width="2.6" stroke-linecap="round"/>
+              <circle cx="76" cy="92" r="6" fill="#E07F6A" opacity=".45"/><circle cx="124" cy="92" r="6" fill="#E07F6A" opacity=".45"/>
+              <path d="M160 92c-6 8-9 13-9 17a9 9 0 0 0 18 0c0-4-3-9-9-17z" fill="#8FC9D4"/>
+              <path d="M172 118c-4 5-6 8-6 11a6 6 0 0 0 12 0c0-3-2-6-6-11z" fill="#8FC9D4" opacity=".7"/>
+              <g fill="#F2A81D"><path d="M34 40l2.4 5.6 5.6 2.4-5.6 2.4L34 56l-2.4-5.6L26 48l5.6-2.4z"/></g>
+            </svg>
+            <h3>Incontinência diurna</h3>
+            <span class="giro__dica"><svg aria-hidden="true"><use href="#virar"/></svg>virar</span>
+          </div>
+          <div class="giro__face giro__verso">
+            <h3>Incontinência diurna</h3>
+            <p>Escapes durante o dia, vontade que chega de repente. Trabalho o controle da bexiga e a rotina do banheiro.</p>
+            <span class="giro__tag">Trato urinário</span>
+          </div>
+        </div>
       </article>
 
-      <article class="card reveal">
-        <h3>Constipação e retenção fecal</h3>
-        <p>Intestino preso, dor para evacuar e medo do vaso. Bexiga e intestino são tratados
-        juntos, porque um interfere direto no funcionamento do outro.</p>
+      <article class="giro reveal" tabindex="0" aria-label="Constipação e retenção fecal. Toque para ler mais" style="--fundo:#FBE1D5;--tom:#B4512B">
+        <div class="giro__int">
+          <div class="giro__face giro__frente">
+            <svg class="giro__arte" viewBox="0 0 200 150" aria-hidden="true">
+              <ellipse cx="100" cy="140" rx="62" ry="6" fill="#3A2A1C" opacity=".07"/>
+              <path d="M36 30H148a21 21 0 0 1 0 42H56a21 21 0 0 0 0 42H136" fill="none" stroke="#E99474" stroke-width="22" stroke-linecap="round"/>
+              <path d="M40 27H140" fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round" opacity=".45"/>
+              <circle cx="92" cy="70" r="3.8" fill="#3A2A1C"/><circle cx="110" cy="70" r="3.8" fill="#3A2A1C"/>
+              <path d="M96 77q5 4 10 0" fill="none" stroke="#3A2A1C" stroke-width="2.4" stroke-linecap="round"/>
+              <circle cx="84" cy="76" r="4.5" fill="#C9553A" opacity=".35"/><circle cx="118" cy="76" r="4.5" fill="#C9553A" opacity=".35"/>
+              <circle cx="168" cy="116" r="14" fill="#9CC9A0"/>
+              <path d="M168 102c2-6 6-9 11-9-1 6-5 9-11 9z" fill="#6FA674"/>
+              <path d="M160 110a8 8 0 0 1 6-5" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" opacity=".6"/>
+            </svg>
+            <h3>Constipação</h3>
+            <span class="giro__dica"><svg aria-hidden="true"><use href="#virar"/></svg>virar</span>
+          </div>
+          <div class="giro__face giro__verso">
+            <h3>Constipação e retenção fecal</h3>
+            <p>Intestino preso, dor e medo do vaso. Bexiga e intestino são tratados juntos: um interfere no outro.</p>
+            <span class="giro__tag">Gastrointestinal</span>
+          </div>
+        </div>
       </article>
 
-      <article class="card reveal">
-        <h3>Infecção urinária de repetição</h3>
-        <p>Quando o antibiótico resolve e alguns meses depois a infecção volta. A fisioterapia
-        atua nas causas que fazem ela voltar, como esvaziamento incompleto da bexiga.</p>
+      <article class="giro reveal" tabindex="0" aria-label="Infecção urinária de repetição. Toque para ler mais" style="--fundo:#DCEEF0;--tom:#3F8796">
+        <div class="giro__int">
+          <div class="giro__face giro__frente">
+            <svg class="giro__arte" viewBox="0 0 200 150" aria-hidden="true">
+              <ellipse cx="100" cy="140" rx="60" ry="6" fill="#3A2A1C" opacity=".07"/>
+              <g fill="none" stroke="#F4A99A" stroke-width="6" stroke-linecap="round"><path d="M52 52c-10-8-13-20-8-32"/><path d="M112 52c10-8 13-20 8-32"/></g>
+              <path d="M82 34c-27 0-43 20-43 45 0 23 18 40 36 43v10h14v-10c18-3 36-20 36-43 0-25-16-45-43-45z" fill="#F4A99A"/>
+              <circle cx="70" cy="78" r="4.2" fill="#3A2A1C"/><circle cx="94" cy="78" r="4.2" fill="#3A2A1C"/>
+              <path d="M76 90q6 5 12 0" fill="none" stroke="#3A2A1C" stroke-width="2.4" stroke-linecap="round"/>
+              <circle cx="60" cy="89" r="5" fill="#E07F6A" opacity=".45"/>
+              <path d="M142 58l26 10v20c0 17-12 29-26 33-14-4-26-16-26-33V68z" fill="#fff"/>
+              <path d="M142 58l26 10v20c0 17-12 29-26 33-14-4-26-16-26-33V68z" fill="none" stroke="#8FC9D4" stroke-width="3.5" stroke-linejoin="round"/>
+              <path d="M131 89l8 8 15-16" fill="none" stroke="#3F8796" stroke-width="4.4" stroke-linecap="round" stroke-linejoin="round"/>
+              <g fill="#fff"><circle cx="176" cy="40" r="3"/><circle cx="30" cy="118" r="2.4"/></g>
+            </svg>
+            <h3>Infecção urinária de repetição</h3>
+            <span class="giro__dica"><svg aria-hidden="true"><use href="#virar"/></svg>virar</span>
+          </div>
+          <div class="giro__face giro__verso">
+            <h3>Infecção urinária de repetição</h3>
+            <p>O antibiótico resolve e meses depois ela volta. Atuo no que faz voltar, como a bexiga que não esvazia.</p>
+            <span class="giro__tag">Trato urinário</span>
+          </div>
+        </div>
       </article>
 
-      <article class="card reveal">
-        <h3>Desfralde e treino do banheiro</h3>
-        <p>Para quem começou cedo demais, começou tarde ou travou no meio do processo. A família
-        sai com um roteiro claro para seguir em casa.</p>
+      <article class="giro reveal" tabindex="0" aria-label="Desfralde. Toque para ler mais" style="--fundo:#E2EEDD;--tom:#4E7D52">
+        <div class="giro__int">
+          <div class="giro__face giro__frente">
+            <svg class="giro__arte" viewBox="0 0 200 150" aria-hidden="true">
+              <ellipse cx="100" cy="140" rx="56" ry="6" fill="#3A2A1C" opacity=".08"/>
+              <path d="M48 84V44a13 13 0 0 1 26 0v40z" fill="#F2A81D"/>
+              <path d="M55 46a6 6 0 0 1 6-6" fill="none" stroke="#fff" stroke-width="3.4" stroke-linecap="round" opacity=".6"/>
+              <path d="M52 84h100l-7 36a13 13 0 0 1-13 10H72a13 13 0 0 1-13-10z" fill="#fff"/>
+              <path d="M59 120a13 13 0 0 0 13 10h60a13 13 0 0 0 13-10z" fill="#3A2A1C" opacity=".05"/>
+              <rect x="44" y="76" width="114" height="12" rx="6" fill="#F2A81D"/>
+              <rect x="56" y="78" width="70" height="3" rx="1.5" fill="#fff" opacity=".5"/>
+              <circle cx="94" cy="104" r="4" fill="#3A2A1C"/><circle cx="116" cy="104" r="4" fill="#3A2A1C"/>
+              <path d="M100 113q5 4 10 0" fill="none" stroke="#3A2A1C" stroke-width="2.4" stroke-linecap="round"/>
+              <circle cx="84" cy="112" r="5" fill="#F4A99A" opacity=".8"/><circle cx="126" cy="112" r="5" fill="#F4A99A" opacity=".8"/>
+              <g fill="#F2A81D"><path d="M40 40l3 7 7 3-7 3-3 7-3-7-7-3 7-3z"/><path d="M160 36l2.4 5.6 5.6 2.4-5.6 2.4-2.4 5.6-2.4-5.6-5.6-2.4 5.6-2.4z"/></g>
+              <circle cx="162" cy="92" r="3" fill="#fff"/><circle cx="36" cy="100" r="2.4" fill="#fff"/>
+            </svg>
+            <h3>Desfralde</h3>
+            <span class="giro__dica"><svg aria-hidden="true"><use href="#virar"/></svg>virar</span>
+          </div>
+          <div class="giro__face giro__verso">
+            <h3>Desfralde e treino do banheiro</h3>
+            <p>Para quem começou cedo, tarde ou travou no meio. A família sai com um roteiro claro para casa.</p>
+            <span class="giro__tag">Rotina</span>
+          </div>
+        </div>
       </article>
 
-      <article class="card reveal">
-        <h3>Crianças com condições neurológicas</h3>
-        <p>Bexiga e intestino neurogênicos, atraso no desenvolvimento e autismo. O plano se
-        adapta ao tempo, ao sensorial e à forma de comunicação de cada criança.</p>
+      <article class="giro reveal" tabindex="0" aria-label="Condições neurológicas. Toque para ler mais" style="--fundo:#FCE6CB;--tom:#A65A1E">
+        <div class="giro__int">
+          <div class="giro__face giro__frente">
+            <svg class="giro__arte" viewBox="0 0 200 150" aria-hidden="true">
+              <ellipse cx="100" cy="140" rx="66" ry="6" fill="#3A2A1C" opacity=".08"/>
+              <rect x="44" y="92" width="46" height="46" rx="9" fill="#F2A81D"/><rect x="44" y="130" width="46" height="8" rx="4" fill="#DE8F06"/>
+              <circle cx="67" cy="112" r="10" fill="#fff" opacity=".9"/>
+              <rect x="98" y="92" width="46" height="46" rx="9" fill="#8FC9D4"/><rect x="98" y="130" width="46" height="8" rx="4" fill="#6FB3C2"/>
+              <path d="M121 101l11 19h-22z" fill="#fff" opacity=".9"/>
+              <rect x="71" y="42" width="46" height="46" rx="9" fill="#F4A99A"/><rect x="71" y="80" width="46" height="8" rx="4" fill="#E58C78"/>
+              <path d="M94 74s-13-7-13-15a6.5 6.5 0 0 1 13-2 6.5 6.5 0 0 1 13 2c0 8-13 15-13 15z" fill="#fff" opacity=".95"/>
+              <g fill="#F2A81D"><path d="M152 44l3 7 7 3-7 3-3 7-3-7-7-3 7-3z"/></g>
+              <circle cx="42" cy="58" r="3" fill="#fff"/>
+            </svg>
+            <h3>Condições neurológicas</h3>
+            <span class="giro__dica"><svg aria-hidden="true"><use href="#virar"/></svg>virar</span>
+          </div>
+          <div class="giro__face giro__verso">
+            <h3>Crianças com condições neurológicas</h3>
+            <p>Bexiga e intestino neurogênicos, atraso no desenvolvimento e autismo. O plano respeita o tempo e o sensorial de cada um.</p>
+            <span class="giro__tag">Neuropediatria</span>
+          </div>
+        </div>
       </article>
     </div>
+
+    <p class="giros__dica so-toque" aria-hidden="true"><span></span>arraste para o lado</p>
   </div>
 </section>
 
-<!-- O bloco amarelo do meio, montado na emenda entre esta dobra e a de uroterapia -->
+<!-- O bloco amarelo do meio -->
 <section class="marco">
-  <div class="wrap marco__int reveal">
-    <svg class="marco__sol" viewBox="0 0 64 64" aria-hidden="true">
-      <g fill="none" stroke="currentColor" stroke-linecap="round">
-        <path stroke-width="3.2" d="M33.2 32A1.9 1.9 0 0 1 32 34.6 3.3 3.3 0 0 1 28 32 4.7 4.7 0 0 1 32 26.6 6.1 6.1 0 0 1 38.9 32 7.6 7.6 0 0 1 32 40.3 9 9 0 0 1 22.3 32 10.4 10.4 0 0 1 32 20.9 11.8 11.8 0 0 1 44.5 32"/>
-        <path stroke-width="4.2" d="M32.6 16 32.9 7"/>
-        <path stroke-width="3.6" d="M41 17.6 45 11.2"/>
-        <path stroke-width="4.4" d="M46.6 24.3 55 19.8"/>
-        <path stroke-width="3.8" d="M49 32.6 57 32.9"/>
-        <path stroke-width="4" d="M45.6 40.5 52.4 44.7"/>
-        <path stroke-width="3.5" d="M40 47 44.2 55"/>
-        <path stroke-width="4.3" d="M31.4 48.5 31.1 57"/>
-        <path stroke-width="3.7" d="M23 46.4 19 52.8"/>
-        <path stroke-width="4.1" d="M17.9 39.5 9 44.2"/>
-        <path stroke-width="3.9" d="M15 31.4 7 31.1"/>
-        <path stroke-width="4.4" d="M18 23.3 11.7 19.3"/>
-        <path stroke-width="3.4" d="M24 17 20 9.5"/>
-      </g>
-    </svg>
-    <div class="marco__txt">
-      <p class="marco__olho">Nefrokids</p>
-      <h2>Reinstaurei o programa de uroterapia da clínica</h2>
-      <p>
-        Montar um programa é diferente de aplicar um. Exige decidir o que entra na avaliação,
-        como o caso é acompanhado ao longo dos meses e o que a família leva para casa. É o
-        trabalho de que mais me orgulho até agora.
-      </p>
+  <div class="wrap">
+    <div class="marco__int reveal">
+      <svg class="linha-viva" viewBox="0 0 600 260" preserveAspectRatio="none" aria-hidden="true">
+        <path d="M28 -10V150a40 40 0 0 0 40 40H600" fill="none" stroke-width="3" stroke-linecap="round"/>
+      </svg>
+      <svg class="marco__sol" aria-hidden="true"><use href="#sol"/></svg>
+      <div class="marco__txt">
+        <p class="marco__olho">Nefrokids</p>
+        <h2>Reinstaurei o programa de uroterapia da clínica</h2>
+        <p>Decidir o que entra na avaliação, como o caso é acompanhado e o que a família leva para casa. O trabalho de que mais me orgulho.</p>
+      </div>
     </div>
   </div>
 </section>
 
 <!-- ===================== 4. UROTERAPIA ===================== -->
 <section class="uro" id="uroterapia">
+  <span class="bolha bolha--c" aria-hidden="true"></span>
+  <span class="bolha bolha--d" aria-hidden="true"></span>
+
   <div class="wrap">
-    <div class="uro__txt reveal">
+    <div class="secao-cab reveal">
       <p class="secao-olho">Uroterapia</p>
-      <h2>A criança aprende como o próprio corpo funciona</h2>
-      <p class="destaque">
-        Uroterapia é o tratamento das disfunções do trato urinário na infância sem cirurgia e
-        sem remédio. É a base do que eu faço no consultório.
-      </p>
-      <p>
-        A maior parte dos escapes de urina na infância não vem de uma doença. Vem de um jeito
-        de usar a bexiga que foi se formando ao longo dos anos: segurar o xixi a manhã inteira
-        na escola, sentar torto no vaso, beber pouca água de dia e muita à noite, fazer força
-        para terminar rápido e voltar a brincar.
-      </p>
-      <p>
-        A uroterapia desmonta esses hábitos um por um. A criança entende como a bexiga enche e
-        esvazia, aprende a reconhecer a vontade de ir ao banheiro antes da urgência chegar, e
-        treina a postura certa para sentar no vaso. Junto disso, a gente organiza a ingestão de
-        líquidos, a alimentação e o intestino.
-      </p>
+      <h2>A criança aprende como <em>o próprio corpo</em> funciona</h2>
+      <p class="secao-lead">Tratamento sem cirurgia e sem remédio. É a base do que faço no consultório.</p>
     </div>
 
-    <div class="uro__modos">
-      <article class="modo reveal">
-        <p class="modo__tag">Uroterapia</p>
-        <h3>Individualizada e direcionada</h3>
-        <p>
-          Cada plano é montado para um paciente só. A abordagem entra nas questões
-          comportamentais que envolvem todo o processo do tratamento, e disso saem estratégias
-          possíveis para o dia a dia daquela criança.
-        </p>
-        <p>
-          A criança preenche o diário da bexiga com a ajuda dos pais e traz na consulta
-          seguinte. É esse diário que mostra o que mudou de uma semana para a outra, e os pais
-          recebem as orientações por escrito para seguir em casa.
-        </p>
-      </article>
+    <ol class="passos">
+      <li class="passo reveal">
+        <span class="passo__n">01</span>
+        <svg class="passo__ico" viewBox="0 0 48 48" aria-hidden="true"><path d="M24 8c-10 0-16 7-16 16 0 8 6 14 13 15v3h6v-3c7-1 13-7 13-15 0-9-6-16-16-16z" fill="none" stroke="currentColor" stroke-width="2.4"/><path d="M11 27c4 2 8-2 13 0s9 2 13 0" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+        <h3>Entende a bexiga</h3>
+        <p>Como ela enche e esvazia.</p>
+      </li>
+      <li class="passo reveal">
+        <span class="passo__n">02</span>
+        <svg class="passo__ico" viewBox="0 0 48 48" aria-hidden="true"><path d="M14 32V22a10 10 0 0 1 20 0v10l3 4H11z" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linejoin="round"/><path d="M20 40a4 4 0 0 0 8 0M24 8v4" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+        <h3>Reconhece a vontade</h3>
+        <p>Antes da urgência chegar.</p>
+      </li>
+      <li class="passo reveal">
+        <span class="passo__n">03</span>
+        <svg class="passo__ico" viewBox="0 0 48 48" aria-hidden="true"><rect x="9" y="16" width="30" height="7" rx="3.5" fill="none" stroke="currentColor" stroke-width="2.4"/><path d="M14 23l-3 16M34 23l3 16M16 32h16" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+        <h3>Senta do jeito certo</h3>
+        <p>Pés apoiados, corpo solto.</p>
+      </li>
+      <li class="passo reveal">
+        <span class="passo__n">04</span>
+        <svg class="passo__ico" viewBox="0 0 48 48" aria-hidden="true"><path d="M20 9c-6 9-10 15-10 20a10 10 0 0 0 20 0c0-5-4-11-10-20z" fill="none" stroke="currentColor" stroke-width="2.4"/><path d="M30 38c8 0 11-7 10-16-8 0-12 5-11 12M31 34l6-6" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+        <h3>Organiza a rotina</h3>
+        <p>Água, comida e intestino.</p>
+      </li>
+    </ol>
 
-      <article class="modo reveal">
-        <p class="modo__tag">Recursos</p>
-        <h3>Biofeedback e neuromodulação</h3>
-        <p>
-          Quando o caso pede, o tratamento comportamental ganha reforço técnico. O biofeedback
-          mostra para a criança, na tela, o que os músculos do assoalho pélvico estão fazendo,
-          e é isso que permite treinar contração e relaxamento com precisão.
-        </p>
-        <p>
-          A neuromodulação entra nas disfunções do trato urinário e gastrointestinal que não
-          respondem só à mudança de hábito.
-        </p>
-      </article>
+    <div class="uro__base">
+
+      <ul class="recursos reveal" aria-label="Recursos do tratamento">
+        <li>
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 3h11a2 2 0 0 1 2 2v16H8a2 2 0 0 1-2-2zM6 17a2 2 0 0 1 2-2h11M10 7h5M10 10h3"/></svg>
+          <div><strong>Diário da bexiga</strong><span>A criança preenche com os pais e mostra o que mudou na semana.</span></div>
+        </li>
+        <li>
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 12h4l2-5 3 10 3-8 2 3h6"/></svg>
+          <div><strong>Biofeedback</strong><span>A criança vê na tela o que o assoalho pélvico está fazendo.</span></div>
+        </li>
+        <li>
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M13 2 5 14h6l-1 8 8-12h-6z"/></svg>
+          <div><strong>Neuromodulação</strong><span>Para os casos que não respondem só à mudança de hábito.</span></div>
+        </li>
+      </ul>
+
+      <details class="mais reveal" id="por-que">
+        <summary>Por que os escapes acontecem?</summary>
+        <div><p>
+          A maior parte dos escapes na infância não vem de uma doença. Vem de um jeito de usar a
+          bexiga que foi se formando: segurar o xixi a manhã inteira na escola, sentar torto no
+          vaso, beber pouca água de dia e muita à noite, fazer força para terminar rápido e voltar
+          a brincar. A uroterapia desmonta esses hábitos um por um.
+        </p></div>
+      </details>
     </div>
   </div>
 </section>
@@ -297,39 +431,28 @@
       <p class="secao-olho">Quem sou</p>
       <h2>Maria Vitória</h2>
       <p class="destaque">
-        Fisioterapeuta especializada em fisioterapia pélvica infantil. Formada pela Universidade
-        Positivo e pós-graduada em Fisioterapia Pélvica e Uroginecológica pela Faculdade
-        Inspirar. Atuo em uropediatria desde junho de 2023.
+        Formada pela Universidade Positivo e pós-graduada em Fisioterapia Pélvica e
+        Uroginecológica pela Faculdade Inspirar. Atuo em uropediatria desde 2023.
       </p>
       <!-- EDITAR: texto aprovado pela Maria Vitória antes de enviar para as clínicas -->
-      <p>
-        Antes da fisioterapia eu fiz Magistério. Foi na sala de aula que aprendi a conversar com
-        criança, e isso mudou o jeito que eu atendo hoje: nada acontece na sessão sem que a
-        criança entenda antes o que vai ser feito.
-      </p>
-      <p>
-        Eu não chego aplicando recurso. Primeiro vem a escuta da criança e da família, depois a
-        avaliação e o estudo do caso. A técnica é escolhida no fim, apoiada na literatura da
-        área, que eu acompanho de perto.
-      </p>
-      <p>
-        Cuidado e acolhimento fazem parte do tratamento: criança constrangida não coopera, e sem
-        a cooperação da criança a uroterapia não funciona.
-      </p>
-      <p>
-        Desde a pós, venho acumulando cursos de atualização em uropediatria. É uma área que se
-        move rápido e que ainda tem pouca gente dedicada exclusivamente a ela.
-      </p>
+      <p>Antes da fisioterapia fiz Magistério. Foi na sala de aula que aprendi a conversar com criança: nada acontece na sessão sem que ela entenda antes.</p>
 
-      <ul class="chips">
-        <li>Uropediatria</li>
-        <li>Fisioterapia pélvica</li>
-        <li>Uroterapia individualizada</li>
-        <li>Biofeedback</li>
-        <li>Neuromodulação</li>
-        <li>Enurese</li>
-        <li>Constipação intestinal</li>
-      </ul>
+      <ol class="pilares" aria-label="Como eu atendo">
+        <li><span>1</span>Escuta</li>
+        <li><span>2</span>Avaliação</li>
+        <li><span>3</span>Técnica</li>
+      </ol>
+
+      <details class="mais">
+        <summary>Ler mais sobre o meu jeito de atender</summary>
+        <div><p>
+          Eu não chego aplicando recurso. Primeiro vem a escuta da criança e da família, depois a
+          avaliação e o estudo do caso, e a técnica é escolhida no fim, apoiada na literatura da
+          área. Cuidado e acolhimento fazem parte do tratamento: criança constrangida não coopera.
+          Desde a pós venho acumulando cursos de atualização em uropediatria, uma área que se move
+          rápido e ainda tem pouca gente dedicada a ela.
+        </p></div>
+      </details>
     </div>
   </div>
 
@@ -343,35 +466,32 @@
       <li class="reveal">
         <span class="linha-tempo__ano">2017</span>
         <h3>Magistério</h3>
-        <p>Formada em Magistério pelo IEPPEP.</p>
+        <p>IEPPEP.</p>
       </li>
       <li class="reveal">
         <span class="linha-tempo__ano">2019</span>
         <h3>Voluntariado e pesquisa</h3>
-        <p>Projetos de RPG e de Pilates na Clínica de Fisioterapia da Universidade Positivo, e
-        auxiliar de pesquisa em <em>Os efeitos do Pilates na prevenção de quedas em idosos</em>.</p>
+        <p>RPG e Pilates na clínica da Universidade Positivo, e pesquisa sobre Pilates na prevenção de quedas em idosos.</p>
       </li>
       <li class="reveal">
         <span class="linha-tempo__ano">2022</span>
-        <h3>Graduação em Fisioterapia</h3>
-        <p>Bacharel em Fisioterapia pela Universidade Positivo, turma de 2022. No mesmo ano,
-        curso básico de bandagem terapêutica com o Prof. Dr. Nelson Morini Junior.</p>
+        <h3>Fisioterapia</h3>
+        <p>Bacharel pela Universidade Positivo. Curso de bandagem terapêutica com o Prof. Dr. Nelson Morini Junior.</p>
       </li>
       <li class="reveal">
         <span class="linha-tempo__ano">2023</span>
-        <h3>Pós-graduação em Fisioterapia Pélvica</h3>
-        <p>Fisioterapia Pélvica e Uroginecológica pela Faculdade Inspirar, com atualização
-        internacional. Iniciada no começo de 2023 e concluída em dezembro do mesmo ano.</p>
+        <h3>Pós em Fisioterapia Pélvica</h3>
+        <p>Pélvica e Uroginecológica pela Faculdade Inspirar, com atualização internacional.</p>
       </li>
       <li class="reveal">
-        <span class="linha-tempo__ano">Junho de 2023</span>
+        <span class="linha-tempo__ano">Jun 2023</span>
         <h3>Nefrokids</h3>
-        <p>Início da atuação em uropediatria. Reinstaurei o programa de uroterapia da clínica.</p>
+        <p>Início em uropediatria e retomada do programa de uroterapia.</p>
       </li>
       <li class="reveal">
-        <span class="linha-tempo__ano">2023 em diante</span>
-        <h3>Atualização em uropediatria</h3>
-        <p>Cinco cursos de atualização concluídos na área.
+        <span class="linha-tempo__ano">Hoje</span>
+        <h3>Atualização constante</h3>
+        <p>Cinco cursos de atualização em uropediatria.
         <!-- EDITAR: conferir os certificados e listar nome e ano de cada curso aqui --></p>
       </li>
     </ol>
@@ -380,34 +500,30 @@
 
 <!-- ===================== 6. DÚVIDAS ===================== -->
 <section class="faq" id="duvidas">
+  <span class="bolha bolha--e" aria-hidden="true"></span>
   <div class="wrap faq__grid">
     <div class="faq__cab reveal">
       <p class="secao-olho">Dúvidas frequentes</p>
-      <h2>O que os pais perguntam antes da primeira consulta</h2>
-      <p class="secao-lead">Se a sua dúvida não estiver aqui, me pergunta direto no WhatsApp.</p>
+      <h2>O que os pais perguntam <em>antes</em> da primeira consulta</h2>
       <a class="btn btn--sol" href="https://wa.me/5500000000000" target="_blank" rel="noopener">Tirar minha dúvida</a>
     </div>
 
     <div class="faq__lista reveal">
       <details>
         <summary>A partir de que idade o xixi na cama vira um problema?</summary>
-        <div><p>Em geral a partir dos 5 anos. Antes disso o controle noturno ainda está se formando. Depois dessa idade, e principalmente quando a criança já ficou seca por um tempo e voltou a molhar, vale avaliar.</p></div>
+        <div><p>Em geral a partir dos 5 anos. Quando a criança já ficou seca por um tempo e voltou a molhar, vale avaliar.</p></div>
       </details>
       <details>
         <summary>O tratamento dói ou é invasivo?</summary>
-        <div><p>Não. A avaliação é externa e funcional, conversada com a criança antes de qualquer toque. Os pais ficam presentes e nada é feito sem que a criança entenda e concorde.</p></div>
-      </details>
-      <details>
-        <summary>O que é uroterapia?</summary>
-        <div><p>É o tratamento das disfunções do trato urinário na infância feito com educação e mudança de hábitos, sem cirurgia e sem remédio. A criança aprende como a bexiga funciona e treina a forma certa de usar o banheiro.</p></div>
+        <div><p>Não. A avaliação é externa e funcional, conversada com a criança antes de qualquer toque. Os pais ficam presentes e nada é feito sem que ela entenda e concorde.</p></div>
       </details>
       <details>
         <summary>Em quantas sessões dá para ver resultado?</summary>
-        <div><p>Depende do caso. A maioria das famílias percebe mudança nas primeiras semanas. O tratamento completo costuma levar alguns meses, com sessões semanais que vão sendo espaçadas conforme a criança melhora.</p></div>
+        <div><p>A maioria das famílias percebe mudança nas primeiras semanas. O tratamento completo costuma levar alguns meses, com sessões que vão sendo espaçadas.</p></div>
       </details>
       <details>
         <summary>Precisa de pedido médico para agendar?</summary>
-        <div><p>Sim, o atendimento parte de indicação médica. Se a criança já acompanha com pediatra, nefrologista, urologista ou gastroenterologista, os exames e relatórios ajudam a montar o plano, e eu converso com a equipe que acompanha o caso.</p></div>
+        <div><p>Sim. Exames e relatórios do pediatra, nefrologista, urologista ou gastroenterologista ajudam a montar o plano, e eu converso com a equipe que acompanha o caso.</p></div>
       </details>
     </div>
   </div>
@@ -415,29 +531,19 @@
 
 <!-- ===================== CONTATO ===================== -->
 <section class="cta">
-  <div class="wrap cta__int">
-    <svg class="cta__sol" viewBox="0 0 64 64" aria-hidden="true">
-      <g fill="none" stroke="currentColor" stroke-linecap="round">
-        <path stroke-width="3.2" d="M33.2 32A1.9 1.9 0 0 1 32 34.6 3.3 3.3 0 0 1 28 32 4.7 4.7 0 0 1 32 26.6 6.1 6.1 0 0 1 38.9 32 7.6 7.6 0 0 1 32 40.3 9 9 0 0 1 22.3 32 10.4 10.4 0 0 1 32 20.9 11.8 11.8 0 0 1 44.5 32"/>
-        <path stroke-width="4.2" d="M32.6 16 32.9 7"/>
-        <path stroke-width="3.6" d="M41 17.6 45 11.2"/>
-        <path stroke-width="4.4" d="M46.6 24.3 55 19.8"/>
-        <path stroke-width="3.8" d="M49 32.6 57 32.9"/>
-        <path stroke-width="4" d="M45.6 40.5 52.4 44.7"/>
-        <path stroke-width="3.5" d="M40 47 44.2 55"/>
-        <path stroke-width="4.3" d="M31.4 48.5 31.1 57"/>
-        <path stroke-width="3.7" d="M23 46.4 19 52.8"/>
-        <path stroke-width="4.1" d="M17.9 39.5 9 44.2"/>
-        <path stroke-width="3.9" d="M15 31.4 7 31.1"/>
-        <path stroke-width="4.4" d="M18 23.3 11.7 19.3"/>
-        <path stroke-width="3.4" d="M24 17 20 9.5"/>
-      </g>
-    </svg>
-    <div class="cta__txt">
-      <h2>Vamos conversar</h2>
-      <p>Me chame no WhatsApp para conversar sobre o meu trabalho em uropediatria.</p>
+  <div class="wrap">
+    <div class="cta__int reveal">
+      <svg class="linha-viva" viewBox="0 0 600 260" preserveAspectRatio="none" aria-hidden="true">
+        <path d="M-20 236H470a34 34 0 0 0 34-34V60a34 34 0 0 1 34-34H640" fill="none" stroke-width="3" stroke-linecap="round"/>
+      </svg>
+      <div class="cta__txt">
+        <h2>Vamos conversar?</h2>
+        <p>Me chame no WhatsApp para falar sobre o meu trabalho em uropediatria.</p>
+      </div>
+      <a class="btn btn--escuro btn--g" href="https://wa.me/5500000000000" target="_blank" rel="noopener">
+        <svg class="btn__ico" aria-hidden="true"><use href="#zap"/></svg>Falar pelo WhatsApp
+      </a>
     </div>
-    <a class="btn btn--escuro btn--g" href="https://wa.me/5500000000000" target="_blank" rel="noopener">Falar pelo WhatsApp</a>
   </div>
 </section>
 
@@ -447,23 +553,7 @@
 <footer class="rodape">
   <div class="wrap rodape__int">
     <div class="rodape__marca">
-      <svg class="rodape__sol" data-logo viewBox="0 0 64 64" aria-hidden="true">
-        <g fill="none" stroke="currentColor" stroke-linecap="round">
-          <path stroke-width="3.2" d="M33.2 32A1.9 1.9 0 0 1 32 34.6 3.3 3.3 0 0 1 28 32 4.7 4.7 0 0 1 32 26.6 6.1 6.1 0 0 1 38.9 32 7.6 7.6 0 0 1 32 40.3 9 9 0 0 1 22.3 32 10.4 10.4 0 0 1 32 20.9 11.8 11.8 0 0 1 44.5 32"/>
-          <path stroke-width="4.2" d="M32.6 16 32.9 7"/>
-          <path stroke-width="3.6" d="M41 17.6 45 11.2"/>
-          <path stroke-width="4.4" d="M46.6 24.3 55 19.8"/>
-          <path stroke-width="3.8" d="M49 32.6 57 32.9"/>
-          <path stroke-width="4" d="M45.6 40.5 52.4 44.7"/>
-          <path stroke-width="3.5" d="M40 47 44.2 55"/>
-          <path stroke-width="4.3" d="M31.4 48.5 31.1 57"/>
-          <path stroke-width="3.7" d="M23 46.4 19 52.8"/>
-          <path stroke-width="4.1" d="M17.9 39.5 9 44.2"/>
-          <path stroke-width="3.9" d="M15 31.4 7 31.1"/>
-          <path stroke-width="4.4" d="M18 23.3 11.7 19.3"/>
-          <path stroke-width="3.4" d="M24 17 20 9.5"/>
-        </g>
-      </svg>
+      <svg class="rodape__sol" data-logo aria-hidden="true"><use href="#sol"/></svg>
       <p class="rodape__nome">Maria Vitória</p>
     </div>
     <p class="rodape__crefito">CREFITO-8 / 000000-F</p>
@@ -471,9 +561,7 @@
 </footer>
 
 <a class="zap" href="https://wa.me/5500000000000" target="_blank" rel="noopener" aria-label="Falar no WhatsApp">
-  <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
-    <path d="M12.04 2c-5.46 0-9.9 4.44-9.9 9.9 0 1.75.46 3.45 1.32 4.95L2 22l5.3-1.38a9.87 9.87 0 0 0 4.74 1.21h.01c5.46 0 9.9-4.44 9.9-9.9 0-2.64-1.03-5.13-2.9-7A9.82 9.82 0 0 0 12.04 2Zm0 18.02h-.01a8.2 8.2 0 0 1-4.18-1.15l-.3-.18-3.11.82.83-3.04-.2-.31a8.21 8.21 0 0 1-1.26-4.37c0-4.54 3.7-8.23 8.24-8.23 2.2 0 4.27.86 5.82 2.42a8.18 8.18 0 0 1 2.41 5.82c0 4.54-3.69 8.22-8.24 8.22Zm4.52-6.16c-.25-.12-1.47-.72-1.69-.81-.23-.08-.39-.12-.56.13-.16.24-.64.8-.78.97-.15.16-.29.18-.53.06-.25-.12-1.05-.39-1.99-1.23-.74-.66-1.23-1.47-1.38-1.72-.14-.25-.01-.38.11-.5.11-.11.25-.29.37-.43.13-.15.17-.25.25-.41.08-.17.04-.31-.02-.43-.06-.12-.56-1.34-.76-1.84-.2-.48-.4-.42-.56-.43h-.48c-.16 0-.43.06-.65.31-.22.25-.85.84-.85 2.05s.87 2.37.99 2.53c.12.16 1.71 2.61 4.15 3.66.58.25 1.03.4 1.38.51.58.19 1.11.16 1.53.1.47-.07 1.47-.6 1.67-1.18.21-.58.21-1.07.15-1.18-.06-.11-.22-.17-.47-.29Z"/>
-  </svg>
+  <svg aria-hidden="true"><use href="#zap"/></svg>
 </a>
 
 <script src="assets/js/main.js"></script>

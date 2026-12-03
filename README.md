@@ -14,12 +14,13 @@ assets/
   img/
     maria-vitoria-hero.jpg      (topo)
     maria-vitoria-retrato.jpg   (Quem sou)
+    coluna.webp                 (desenho da coluna, fonte da máscara embutida no CSS)
     favicon.svg
 ```
 
 A logo definitiva ainda não existe. O sol do cabeçalho é um desenho feito para este projeto,
-na linha da referência enviada. Quando a logo dela ficar pronta, substitui o `svg.marca__sol`
-no `index.html` (o comentário `ESPAÇO DA LOGO` marca o lugar).
+na linha da referência enviada. Quando a logo dela ficar pronta, basta salvar o arquivo como
+`assets/img/logo-sol.svg` (ou `.png`): o script troca o sol sozinho.
 
 ## O que ainda precisa ser preenchido
 
@@ -39,11 +40,22 @@ O repositório precisa ser público (Pages não publica repositório privado em 
 Depois: *Settings → Pages → Source: Deploy from a branch → `main` / `root`*.
 O site fica em `https://<usuario>.github.io/<repositorio>/`.
 
+## Elementos visuais
+
+- **Coluna no canto esquerdo** (telas a partir de 1100px): o desenho enviado vira máscara e vai
+  se preenchendo de cima para baixo conforme a pessoa rola a página. Para trocar o desenho,
+  substituir `assets/img/coluna.webp` e regerar o `data:` no fim do `style.css`.
+- **Estrada dos sinais**: o caminho que vai e volta remete ao intestino sem desenhar o órgão.
+- **Cartões que viram** em "O que eu trato": no computador viram com o mouse, no celular com
+  toque e viram carrossel de arrastar. As ilustrações são SVG dentro do `index.html`; para usar
+  foto de banco de imagem, trocar o `<svg class="giro__arte">` por `<img class="giro__arte" src="..." alt="">`.
+- **Textos longos** ficam recolhidos em "Ler mais" (uroterapia e Quem sou).
+
 ## Decisões de design
 
 - Público do portfólio: **clínicas e recrutadores**, não pacientes.
 - Paleta quente (âmbar, terracota e creme) para fugir do roxo, azul e verde padrão da saúde.
 - Tipografia: **Fraunces** nos títulos e **Figtree** no texto.
 - Sem seção escura e sem travessão no texto.
-- Duas faixas ficam montadas por cima da emenda entre dobras: a faixa branca de informações
-  rápidas (topo) e o bloco amarelo de contato (final).
+- Superfícies foscas (grão leve por cima da página), vidro nos elementos que flutuam e sombras
+  em camadas, para fugir do visual chapado.

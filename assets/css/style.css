@@ -281,39 +281,86 @@ section{position:relative}
 .hero__acoes{display:flex;flex-wrap:wrap;gap:12px;margin-top:34px}
 
 .hero__foto{position:relative;justify-self:end;width:100%;max-width:450px;margin-right:20px}
-/* A Maria recortada sobre um arco âmbar: tira o branco do fundo de cima do jaleco branco */
+/* A Maria recortada sobre um arco pêssego rosado: o jaleco branco se destaca sem puxar para o amarelo */
 .hero__arco{
   position:relative;z-index:1;
   aspect-ratio:4/4.9;width:100%;overflow:hidden;
   border-radius:300px 300px 30px 30px;
   background:
-    radial-gradient(70% 55% at 50% 30%,rgba(255,236,190,.9),transparent 70%),
-    linear-gradient(170deg,#F7C25A 0%,var(--sol) 45%,#E08C10 100%);
+    radial-gradient(70% 55% at 50% 28%,rgba(255,236,226,.85),transparent 70%),
+    linear-gradient(170deg,#F6CDBB 0%,#E9A58C 55%,#CF7A5E 100%);
   box-shadow:inset 0 1px 0 rgba(255,255,255,.5),var(--sh-3);
   border:6px solid #fff;
 }
 .hero__arco img{
   position:absolute;left:50%;top:5%;transform:translateX(-50%);
   width:100%;max-width:none;height:auto;
-  filter:drop-shadow(0 18px 24px rgba(110,60,0,.28));
+  filter:drop-shadow(0 18px 24px rgba(110,40,20,.3));
 }
 .hero__sol{
   position:absolute;z-index:0;right:-34px;top:-26px;width:130px;height:130px;
   color:var(--sol);opacity:.55;
 }
-.servicos{list-style:none;margin:30px 0 0;padding:0;display:flex;flex-wrap:wrap;gap:8px;max-width:520px}
+
+/* Selos de vidro sobre a foto, do peito para baixo: o rosto fica livre */
+.servicos{list-style:none;margin:0;padding:0;position:absolute;inset:0;z-index:2;pointer-events:none}
 .servicos li{
-  display:inline-flex;align-items:center;gap:8px;
-  font-size:.86rem;font-weight:600;color:var(--tinta);
-  padding:8px 14px 8px 11px;border-radius:999px;
-  background:var(--vidro);border:1px solid var(--vidro-borda);
-  -webkit-backdrop-filter:var(--desfoque);backdrop-filter:var(--desfoque);
-  box-shadow:var(--luz),var(--sh-1);
+  position:absolute;
+  display:inline-flex;align-items:center;gap:8px;white-space:nowrap;
+  font-size:.9rem;font-weight:700;color:var(--tinta);
+  padding:10px 16px 10px 12px;border-radius:999px;
+  background:rgba(255,250,244,.72);border:1px solid rgba(255,255,255,.9);
+  -webkit-backdrop-filter:blur(14px) saturate(1.4);backdrop-filter:blur(14px) saturate(1.4);
+  box-shadow:inset 0 1px 0 #fff,0 2px 4px rgba(90,40,20,.08),0 14px 28px -10px rgba(90,40,20,.35);
+  animation:selo 5s ease-in-out infinite alternate;
 }
-.servicos li::before{content:"";width:7px;height:7px;border-radius:50%;background:var(--sol);box-shadow:0 0 0 3px rgba(242,168,29,.22)}
+.servicos li::before{content:"";width:9px;height:9px;border-radius:50%;background:var(--terra);box-shadow:0 0 0 4px rgba(194,82,42,.18)}
+.servicos li:nth-child(1){left:-16%;top:50%}
+.servicos li:nth-child(2){right:-12%;top:61%;animation-delay:-1.2s}
+.servicos li:nth-child(3){left:-10%;top:73%;animation-delay:-2.4s}
+.servicos li:nth-child(4){right:-6%;top:85%;animation-delay:-3.6s}
+.servicos li:nth-child(even)::before{background:var(--sol);box-shadow:0 0 0 4px rgba(242,168,29,.22)}
+@keyframes selo{from{transform:translateY(0)}to{transform:translateY(-7px)}}
 
+/* ---------------- 2. O Gota ---------------- */
+.gota{
+  position:relative;z-index:1;
+  padding:clamp(70px,8vw,110px) 0 clamp(110px,11vw,150px);
+  background:
+    radial-gradient(60% 70% at 15% 40%,rgba(255,255,255,.75),transparent 70%),
+    linear-gradient(180deg,#E6F3F7,#EEF5F2);
+  border-radius:48px 48px 0 0;margin-top:-48px;
+  box-shadow:0 -1px 0 rgba(255,255,255,.8),0 -30px 60px -40px rgba(30,80,110,.3);
+}
+.gota__grid{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(32px,5vw,72px);align-items:center}
+.gota__palco{margin:0;text-align:center}
+.gota__fila{display:flex;align-items:flex-end;justify-content:center;gap:clamp(4px,1.5vw,18px)}
+.gota__p{height:auto;filter:drop-shadow(0 16px 18px rgba(30,90,140,.22))}
+.gota__p--1{width:20%;opacity:.95}
+.gota__p--2{width:30%}
+.gota__p--3{width:42%;animation:gota-voa 4s ease-in-out infinite alternate}
+@keyframes gota-voa{from{transform:translateY(0) rotate(-3deg)}to{transform:translateY(-10px) rotate(3deg)}}
+.gota__palco figcaption{
+  display:inline-block;margin-top:18px;
+  font-family:"Fraunces",serif;font-style:italic;font-size:1.05rem;color:#2C6E8A;
+  padding:8px 18px;border-radius:999px;
+  background:rgba(255,255,255,.6);border:1px solid rgba(255,255,255,.9);
+  box-shadow:0 10px 24px -14px rgba(30,90,140,.5);
+}
+.gota h2{font-size:clamp(2.1rem,3.8vw,3.1rem)}
+.gota h2 em{color:#2F8DB5}
+.gota__lista{list-style:none;margin:28px 0 0;padding:0;display:grid;gap:12px}
+.gota__lista li{
+  display:flex;align-items:center;gap:14px;
+  font-weight:600;color:var(--tinta);
+  padding:12px 18px 12px 12px;border-radius:20px;
+  background:rgba(255,255,255,.62);border:1px solid rgba(255,255,255,.9);
+  -webkit-backdrop-filter:blur(12px);backdrop-filter:blur(12px);
+  box-shadow:inset 0 1px 0 #fff,0 12px 26px -16px rgba(30,80,110,.45);
+}
+.gota__lista svg{flex:none;width:42px;height:42px;padding:6px;border-radius:14px;background:#fff;box-shadow:0 3px 8px rgba(30,80,110,.12)}
 
-/* ---------------- 2. Sinais: a estrada que vai e volta ---------------- */
+/* ---------------- 3. Sinais: o caminho que segue o intestino ---------------- */
 .sinais{
   padding:clamp(70px,8vw,110px) 0;
   background:var(--creme-2);
@@ -321,62 +368,28 @@ section{position:relative}
   margin-top:-48px;
   box-shadow:0 -1px 0 rgba(255,255,255,.8),0 -30px 60px -40px rgba(74,48,18,.25);
 }
-.sinais__grid{display:grid;grid-template-columns:.8fr 1.2fr;gap:clamp(32px,5vw,64px);align-items:center}
+.sinais{position:relative;z-index:2}
+.sinais__cab{text-align:center;max-width:640px;margin:0 auto clamp(26px,4vw,44px)}
+.sinais__cab .secao-lead{margin-inline:auto}
+.estrada-palco{max-width:960px;margin:0 auto}
 
-.estrada{
-  --h:66px;--g:20px;--r:calc(var(--h) + var(--g) / 2);
-  --estrada:#C9643C;
-  list-style:none;margin:0;padding:0 var(--r);
-  display:flex;flex-direction:column;gap:var(--g);
-  filter:drop-shadow(0 14px 18px rgba(120,50,20,.2)) drop-shadow(0 2px 2px rgba(120,50,20,.12));
-}
-.estrada li{
-  position:relative;height:var(--h);
-  display:flex;align-items:center;gap:14px;
-  padding:0 18px;
-  background:var(--estrada);
-  color:#FFF6EA;font-weight:600;font-size:1rem;letter-spacing:-.005em;line-height:1.2;
-}
-/* As curvas: meio anel que liga uma linha à próxima, alternando os lados */
-.estrada li:not(:last-child)::after{
-  content:"";position:absolute;top:0;
-  width:var(--r);height:calc(var(--h) * 2 + var(--g));
-  border:var(--h) solid var(--estrada);
-  box-sizing:border-box;pointer-events:none;
-}
-.estrada li:nth-child(odd):not(:last-child)::after{right:calc(var(--r) * -1);border-left:0;border-radius:0 999px 999px 0}
-.estrada li:nth-child(even):not(:last-child)::after{left:calc(var(--r) * -1);border-right:0;border-radius:999px 0 0 999px}
-/* As pontas soltas do caminho ficam arredondadas */
-.estrada li:first-child{border-radius:999px 0 0 999px}
-.estrada li:last-child:nth-child(even){border-radius:999px 0 0 999px}
-.estrada li:last-child:nth-child(odd){border-radius:0 999px 999px 0}
-/* Linha tracejada no meio da estrada, como faixa de rua de brinquedo */
-.estrada li::before{
-  content:"";position:absolute;left:0;right:0;bottom:7px;height:2px;
-  background:repeating-linear-gradient(90deg,rgba(255,246,234,.35) 0 10px,transparent 10px 20px);
-}
-.estrada__n{
-  flex:none;width:34px;height:34px;border-radius:50%;
-  display:grid;place-items:center;
-  background:#FFF6EA;color:var(--terra);
-  font-family:"Fraunces",serif;font-weight:700;font-size:.95rem;
-  box-shadow:0 2px 4px rgba(90,30,10,.25);
-}
 
-/* ---------------- 3. Cartões que viram ---------------- */
+.estrada{display:block;width:100%;height:auto;overflow:visible}
+.estrada--estreita{display:none}
+.estrada defs path{fill:none}
+.estrada__sombra{fill:none;stroke:rgba(110,40,15,.22);stroke-linecap:round;stroke-linejoin:round;transform:translateY(10px);filter:blur(8px)}
+.estrada__tubo{fill:none;stroke:#BD5832;stroke-linecap:round;stroke-linejoin:round}
+.estrada__miolo{fill:none;stroke:#D47048;stroke-linecap:round;stroke-linejoin:round}
+.estrada__item circle{fill:#FFF6EA;filter:drop-shadow(0 2px 3px rgba(90,30,10,.3))}
+.estrada__n{fill:var(--terra);font-family:"Fraunces",serif;font-weight:700;font-size:24px;text-anchor:middle;dominant-baseline:central}
+.estrada--estreita .estrada__n{font-size:18px}
+.estrada__txt{fill:#FFF6EA;font-family:"Figtree",sans-serif;font-weight:600;dominant-baseline:central}
+
+/* ---------------- 4. Cartões que viram ---------------- */
 .atend{padding:clamp(70px,8vw,110px) 0 clamp(40px,5vw,60px)}
 
-.giros__cab{
-  display:flex;align-items:center;justify-content:center;gap:clamp(12px,2vw,26px);
-  max-width:760px;margin:0 auto 48px;text-align:left;
-}
+.giros__cab{max-width:760px;margin:0 auto 48px;text-align:center}
 .giros__cab h2{font-size:clamp(1.9rem,3.4vw,2.8rem)}
-.giros__gota{
-  width:clamp(96px,11vw,140px);height:auto;flex:none;
-  filter:drop-shadow(0 14px 18px rgba(30,90,140,.25));
-  animation:gota-voa 4s ease-in-out infinite alternate;
-}
-@keyframes gota-voa{from{transform:translateY(0) rotate(-3deg)}to{transform:translateY(-10px) rotate(3deg)}}
 .giros{display:grid;grid-template-columns:repeat(3,1fr);gap:22px;perspective:1400px}
 
 .giro{
@@ -412,6 +425,11 @@ section{position:relative}
   /* contorno branco de adesivo, no mesmo espírito da Gota */
   filter:drop-shadow(2.5px 0 0 #fff) drop-shadow(-2.5px 0 0 #fff) drop-shadow(0 2.5px 0 #fff) drop-shadow(0 -2.5px 0 #fff) drop-shadow(0 10px 12px rgba(74,48,18,.16));
 }
+.giro__arte--img{position:relative;display:grid;place-items:center}
+.giro__arte--img img{width:auto;height:100%;max-width:100%;max-height:100%;object-fit:contain}
+.giro__escudo{position:absolute;right:12%;bottom:12%;width:24%;height:auto}
+.giro__marca img{width:100%;height:auto}
+.giro__marca .giro__escudo{display:none}
 .giro:hover .giro__arte{transform:scale(1.04) rotate(-1deg)}
 .giro__frente h3{font-size:1.28rem;color:var(--tinta);padding-right:70px}
 .giro__dica{
@@ -499,10 +517,12 @@ section{position:relative}
   color:var(--sol);opacity:.8;
 }
 .passo__ico{
-  width:54px;height:54px;padding:10px;border-radius:16px;margin-bottom:18px;
-  color:var(--terra);background:var(--sol-vapor);
-  box-shadow:inset 0 0 0 1px rgba(242,168,29,.25);
+  width:72px;height:72px;padding:10px;border-radius:24px;margin-bottom:18px;
+  background:radial-gradient(80% 80% at 30% 20%,#fff,#FFF1DF);
+  box-shadow:inset 0 1px 0 #fff,0 0 0 1px rgba(194,82,42,.1),0 12px 22px -12px rgba(122,46,62,.45);
+  transition:transform .4s cubic-bezier(.3,1.6,.5,1);
 }
+.passo:hover .passo__ico{transform:rotate(-6deg) scale(1.08)}
 .passo h3{font-size:1.14rem;margin-bottom:6px}
 .passo p{font-size:.93rem;color:var(--tinta-2);margin:0}
 
@@ -687,10 +707,11 @@ section{position:relative}
 
 /* ---------------- Responsivo ---------------- */
 @media (max-width:1000px){
-  .nav,.topo__cta{display:none}
+  .nav{display:none}
   .menu-btn{display:flex}
   .hero__foto{margin-right:0}
-  .sinais__grid,.faq__grid,.sobre__grid{grid-template-columns:1fr}
+  .faq__grid,.sobre__grid,.gota__grid{grid-template-columns:1fr}
+  .gota__palco{max-width:520px;margin-inline:auto}
   .recursos{grid-template-columns:1fr}
   .giros{grid-template-columns:repeat(2,1fr)}
   .passos{grid-template-columns:repeat(2,1fr)}
@@ -719,14 +740,17 @@ section{position:relative}
   .hero{padding-top:28px}
   .hero__acoes .btn{flex:1 1 100%}
   .hero__foto{max-width:300px}
-  .servicos li{font-size:.8rem}
-  .giros__cab{flex-direction:column;text-align:center;gap:6px}
+  .servicos li{font-size:.78rem;padding:8px 12px 8px 10px}
+  .servicos li:nth-child(1){left:-6%}
+  .servicos li:nth-child(2){right:-6%}
+  .servicos li:nth-child(3){left:-4%}
+  .servicos li:nth-child(4){right:-2%}
+  .gota{border-radius:32px 32px 0 0;margin-top:-32px}
+  .gota__txt{order:-1}
+  .estrada--larga{display:none}
+  .estrada--estreita{display:block}
 
   .sinais{border-radius:32px 32px 0 0;margin-top:-32px}
-  .estrada{--h:60px;--g:12px}
-  .estrada li{font-size:.86rem;gap:10px;padding:0 10px}
-  .estrada__n{width:28px;height:28px;font-size:.82rem}
-  .estrada li::before{display:none}
   .so-toque{display:block}.so-tela-larga{display:none}
   .pilares{gap:8px}
   .pilares li{padding:8px 14px 8px 8px;font-size:.88rem}
@@ -762,7 +786,6 @@ section{position:relative}
 @media (max-width:400px){
   .hero h1{font-size:2.2rem}
   .foto--arco{border-radius:200px 200px 24px 24px}
-  .estrada li{font-size:.8rem}
 }
 
 @media (prefers-reduced-motion:reduce){

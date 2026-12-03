@@ -14,7 +14,9 @@ assets/
   img/
     maria-vitoria-hero.jpg      (foto original do topo)
     maria-vitoria-recorte.webp  (a mesma foto sem o fundo branco, usada no topo)
-    gota.webp                   (a Gota, mascote do app Gota, como apoio nos cartões)
+    gota.webp, gota-acenando.webp, gota-triste.webp  (o Gota, mascote do app, na seção "Conheça o Gota")
+    gota-bexiga.webp, gota-bexiga-cheia.webp         (bexigas do app Gota, nos cartões)
+tools/estrada.py                (gera o caminho ondulado dos sinais)
     maria-vitoria-retrato.jpg   (Quem sou)
     coluna.webp                 (desenho da coluna, fonte da máscara embutida no CSS)
     favicon.svg
@@ -32,7 +34,7 @@ Marcado com `<!-- EDITAR: ... -->` no `index.html`:
 - **CREFITO** — número real, na seção "Quem sou" e no rodapé.
 - **Cursos de atualização** — a linha do tempo diz "cinco cursos" de forma genérica. Quando os
   certificados estiverem em mão, listar nome e ano de cada um.
-- **Serviços do topo** — a lista diz "Uroterapia em grupo"; confirmar com a Maria Vitória.
+- **Serviços do topo** — os selos sobre a foto (Trato urinário, Uroterapia, Biofeedback, Neuromodulação); confirmar com a Maria Vitória.
 - **Textos da seção "Quem sou"** — precisam de aprovação da Maria Vitória antes do envio.
 - **`<meta name="robots" content="noindex, nofollow">`** — tirar quando os dados reais entrarem,
   hoje ele impede o Google de indexar a versão de rascunho.
@@ -48,9 +50,12 @@ O site fica em `https://<usuario>.github.io/<repositorio>/`.
 - **Coluna no canto esquerdo** (telas a partir de 1100px): o desenho enviado vira máscara e vai
   se preenchendo de cima para baixo conforme a pessoa rola a página. Para trocar o desenho,
   substituir `assets/img/coluna.webp` e regerar o `data:` no fim do `style.css`.
-- **Estrada dos sinais**: o caminho que vai e volta remete ao intestino sem desenhar o órgão.
+- **Estrada dos sinais**: um caminho ondulado que vai e volta como o intestino, centralizado, com o
+  texto sempre lido da esquerda para a direita. Para mudar os sinais, editar a lista em
+  `tools/estrada.py`, rodar `python3 tools/estrada.py` e colar os dois SVGs no lugar dos atuais.
+- **Conheça o Gota**: seção antes dos sinais explicando o app. Mostra o Gota tristinho, normal e herói.
 - **Cartões que viram** em "O que eu trato": no computador viram com o mouse, no celular com
-  toque e viram carrossel de arrastar. As ilustrações são SVG dentro do `index.html`; para usar
+  toque e viram carrossel de arrastar. As ilustrações seguem o traço das bexigas do Gota (contorno vinho, cores chapadas, rostinho de olhos fechados); são SVG dentro do `index.html` ou imagens do app; para usar
   foto de banco de imagem, trocar o `<svg class="giro__arte">` por `<img class="giro__arte" src="..." alt="">`.
 - **Textos longos** ficam recolhidos em "Ler mais" (uroterapia e Quem sou).
 

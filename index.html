@@ -71,6 +71,7 @@
     </a>
 
     <nav class="nav" aria-label="Navegação principal">
+      <a href="#gota">Gota</a>
       <a href="#sinais">Sinais</a>
       <a href="#atendimentos">O que eu trato</a>
       <a href="#uroterapia">Uroterapia</a>
@@ -78,21 +79,18 @@
       <a href="#duvidas">Dúvidas</a>
     </nav>
 
-    <!-- EDITAR: trocar o número em TODOS os links wa.me -->
-    <a class="btn btn--sol topo__cta" href="https://wa.me/5500000000000" target="_blank" rel="noopener">Falar comigo</a>
-
     <button class="menu-btn" type="button" aria-expanded="false" aria-controls="nav-mobile" aria-label="Abrir menu">
       <span></span><span></span><span></span>
     </button>
   </div>
 
   <div class="nav-mobile" id="nav-mobile" hidden>
-    <a href="#sinais">Sinais</a>
+    <a href="#gota">Gota</a>
+      <a href="#sinais">Sinais</a>
     <a href="#atendimentos">O que eu trato</a>
     <a href="#uroterapia">Uroterapia</a>
     <a href="#sobre">Quem sou</a>
     <a href="#duvidas">Dúvidas</a>
-    <a class="btn btn--sol" href="https://wa.me/5500000000000" target="_blank" rel="noopener">Falar comigo</a>
   </div>
 </header>
 
@@ -116,13 +114,6 @@
         </a>
         <a class="btn btn--vidro btn--g" href="#sobre">Ver formação</a>
       </div>
-      <!-- EDITAR: confirmar com a Maria Vitória os serviços desta lista -->
-      <ul class="servicos" aria-label="O que eu faço">
-        <li>Tratamento do trato urinário</li>
-        <li>Uroterapia em grupo</li>
-        <li>Biofeedback</li>
-        <li>Neuromodulação</li>
-      </ul>
     </div>
 
     <div class="hero__foto reveal">
@@ -130,35 +121,60 @@
         <img src="assets/img/maria-vitoria-recorte.webp" alt="Maria Vitória, fisioterapeuta pélvica" width="640" height="960">
       </div>
       <svg class="hero__sol" aria-hidden="true"><use href="#sol"/></svg>
+      <!-- EDITAR: confirmar com a Maria Vitória os serviços desta lista -->
+      <ul class="servicos" aria-label="O que eu faço">
+        <li>Trato urinário</li>
+        <li>Uroterapia</li>
+        <li>Biofeedback</li>
+        <li>Neuromodulação</li>
+      </ul>
     </div>
   </div>
 </section>
 
-<!-- ===================== 2. SINAIS ===================== -->
+<!-- ===================== 2. O GOTA ===================== -->
+<section class="gota" id="gota">
+  <div class="wrap gota__grid">
+    <figure class="gota__palco reveal">
+      <div class="gota__fila" aria-hidden="true">
+        <img class="gota__p gota__p--1" src="assets/img/gota-triste.webp" alt="" width="320" height="440" loading="lazy">
+        <img class="gota__p gota__p--2" src="assets/img/gota-acenando.webp" alt="" width="377" height="380" loading="lazy">
+        <img class="gota__p gota__p--3" src="assets/img/gota.webp" alt="" width="437" height="420" loading="lazy">
+      </div>
+      <figcaption>Sem água ele fica tristinho. A cada copo, ele cresce.</figcaption>
+    </figure>
+    <div class="gota__txt reveal">
+      <h2>Conheça o <em>Gota</em></h2>
+      <p class="secao-lead">O Gota veio para ajudar no controle das rotinas e do trato urinário das crianças.</p>
+      <ul class="gota__lista">
+        <li><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16 4l3.6 7.4 8.1 1.2-5.9 5.7 1.4 8.1L16 22.6l-7.2 3.8 1.4-8.1-5.9-5.7 8.1-1.2z" fill="#FFC94A" stroke="#7A2E3E" stroke-width="2.2" stroke-linejoin="round"/></svg>Rotina do dia com estrelas</li>
+        <li><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16 4c-6 8-9 12.5-9 16.5a9 9 0 0 0 18 0C25 16.5 22 12 16 4z" fill="#7FCBEA" stroke="#7A2E3E" stroke-width="2.2" stroke-linejoin="round"/><path d="M11.5 20a4.5 4.5 0 0 0 3 4.2" fill="none" stroke="#fff" stroke-width="2.2" stroke-linecap="round"/></svg>Lembretes de água e de xixi</li>
+        <li><svg viewBox="0 0 32 32" aria-hidden="true"><rect x="6" y="6" width="20" height="23" rx="4" fill="#FFE6D6" stroke="#7A2E3E" stroke-width="2.2"/><rect x="11" y="3.5" width="10" height="6" rx="2.5" fill="#F58C7A" stroke="#7A2E3E" stroke-width="2.2"/><path d="M11 17l3 3 6-6" fill="none" stroke="#7A2E3E" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"/></svg>Registros enviados para o acompanhamento</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== 3. SINAIS ===================== -->
 <section class="sinais" id="sinais">
-  <div class="wrap sinais__grid">
+  <div class="wrap">
     <div class="sinais__cab reveal">
       <h2>Sinais que merecem <em>uma avaliação</em></h2>
       <p class="secao-lead">Um sinal sozinho nem sempre quer dizer algo. Dois ou três juntos, vale investigar.</p>
     </div>
 
-    <!-- O caminho dos sinais é a mesma semiótica do intestino: uma estrada que vai e volta -->
-    <ol class="estrada reveal" aria-label="Sinais de alerta">
-      <li><span class="estrada__n">1</span>Xixi na cama depois dos 5 anos</li>
-      <li><span class="estrada__n">2</span>Roupa íntima úmida durante o dia</li>
-      <li><span class="estrada__n">3</span>Segura até o último minuto</li>
-      <li><span class="estrada__n">4</span>Intestino preso ou dor para evacuar</li>
-      <li><span class="estrada__n">5</span>Infecção urinária que sempre volta</li>
-      <li><span class="estrada__n">6</span>Medo de dormir fora de casa</li>
-    </ol>
+    <!-- O caminho dos sinais segue o movimento do intestino. Gerado por tools/estrada.py -->
+    <div class="estrada-palco reveal">
+    <svg class="estrada estrada--larga" viewBox="0 0 1000 704" role="img" aria-label="Sinais de alerta"><defs><path id="estrada--larga-t0" d="M110.0 85.0 C166.8 85.0 209.2 59.0 266.0 59.0 C322.8 59.0 365.2 85.0 422.0 85.0 C478.8 85.0 521.2 59.0 578.0 59.0 C634.8 59.0 677.2 85.0 734.0 85.0 C790.8 85.0 833.2 59.0 890.0 59.0"/><path id="estrada--larga-t1" d="M110.0 197.0 C166.8 197.0 209.2 171.0 266.0 171.0 C322.8 171.0 365.2 197.0 422.0 197.0 C478.8 197.0 521.2 171.0 578.0 171.0 C634.8 171.0 677.2 197.0 734.0 197.0 C790.8 197.0 833.2 171.0 890.0 171.0"/><path id="estrada--larga-t2" d="M110.0 309.0 C166.8 309.0 209.2 283.0 266.0 283.0 C322.8 283.0 365.2 309.0 422.0 309.0 C478.8 309.0 521.2 283.0 578.0 283.0 C634.8 283.0 677.2 309.0 734.0 309.0 C790.8 309.0 833.2 283.0 890.0 283.0"/><path id="estrada--larga-t3" d="M110.0 421.0 C166.8 421.0 209.2 395.0 266.0 395.0 C322.8 395.0 365.2 421.0 422.0 421.0 C478.8 421.0 521.2 395.0 578.0 395.0 C634.8 395.0 677.2 421.0 734.0 421.0 C790.8 421.0 833.2 395.0 890.0 395.0"/><path id="estrada--larga-t4" d="M110.0 533.0 C166.8 533.0 209.2 507.0 266.0 507.0 C322.8 507.0 365.2 533.0 422.0 533.0 C478.8 533.0 521.2 507.0 578.0 507.0 C634.8 507.0 677.2 533.0 734.0 533.0 C790.8 533.0 833.2 507.0 890.0 507.0"/><path id="estrada--larga-t5" d="M110.0 645.0 C166.8 645.0 209.2 619.0 266.0 619.0 C322.8 619.0 365.2 645.0 422.0 645.0 C478.8 645.0 521.2 619.0 578.0 619.0 C634.8 619.0 677.2 645.0 734.0 645.0 C790.8 645.0 833.2 619.0 890.0 619.0"/></defs><path class="estrada__sombra" d="M110.0 85.0 C166.8 85.0 209.2 59.0 266.0 59.0 C322.8 59.0 365.2 85.0 422.0 85.0 C478.8 85.0 521.2 59.0 578.0 59.0 C634.8 59.0 677.2 85.0 734.0 85.0 C790.8 85.0 833.2 59.0 890.0 59.0 A56.0 56.0 0 0 1 890.0 171.0 C833.2 171.0 790.8 197.0 734.0 197.0 C677.2 197.0 634.8 171.0 578.0 171.0 C521.2 171.0 478.8 197.0 422.0 197.0 C365.2 197.0 322.8 171.0 266.0 171.0 C209.2 171.0 166.8 197.0 110.0 197.0 A56.0 56.0 0 0 0 110.0 309.0 C166.8 309.0 209.2 283.0 266.0 283.0 C322.8 283.0 365.2 309.0 422.0 309.0 C478.8 309.0 521.2 283.0 578.0 283.0 C634.8 283.0 677.2 309.0 734.0 309.0 C790.8 309.0 833.2 283.0 890.0 283.0 A56.0 56.0 0 0 1 890.0 395.0 C833.2 395.0 790.8 421.0 734.0 421.0 C677.2 421.0 634.8 395.0 578.0 395.0 C521.2 395.0 478.8 421.0 422.0 421.0 C365.2 421.0 322.8 395.0 266.0 395.0 C209.2 395.0 166.8 421.0 110.0 421.0 A56.0 56.0 0 0 0 110.0 533.0 C166.8 533.0 209.2 507.0 266.0 507.0 C322.8 507.0 365.2 533.0 422.0 533.0 C478.8 533.0 521.2 507.0 578.0 507.0 C634.8 507.0 677.2 533.0 734.0 533.0 C790.8 533.0 833.2 507.0 890.0 507.0 A56.0 56.0 0 0 1 890.0 619.0 C833.2 619.0 790.8 645.0 734.0 645.0 C677.2 645.0 634.8 619.0 578.0 619.0 C521.2 619.0 478.8 645.0 422.0 645.0 C365.2 645.0 322.8 619.0 266.0 619.0 C209.2 619.0 166.8 645.0 110.0 645.0" stroke-width="84"/><path class="estrada__tubo" d="M110.0 85.0 C166.8 85.0 209.2 59.0 266.0 59.0 C322.8 59.0 365.2 85.0 422.0 85.0 C478.8 85.0 521.2 59.0 578.0 59.0 C634.8 59.0 677.2 85.0 734.0 85.0 C790.8 85.0 833.2 59.0 890.0 59.0 A56.0 56.0 0 0 1 890.0 171.0 C833.2 171.0 790.8 197.0 734.0 197.0 C677.2 197.0 634.8 171.0 578.0 171.0 C521.2 171.0 478.8 197.0 422.0 197.0 C365.2 197.0 322.8 171.0 266.0 171.0 C209.2 171.0 166.8 197.0 110.0 197.0 A56.0 56.0 0 0 0 110.0 309.0 C166.8 309.0 209.2 283.0 266.0 283.0 C322.8 283.0 365.2 309.0 422.0 309.0 C478.8 309.0 521.2 283.0 578.0 283.0 C634.8 283.0 677.2 309.0 734.0 309.0 C790.8 309.0 833.2 283.0 890.0 283.0 A56.0 56.0 0 0 1 890.0 395.0 C833.2 395.0 790.8 421.0 734.0 421.0 C677.2 421.0 634.8 395.0 578.0 395.0 C521.2 395.0 478.8 421.0 422.0 421.0 C365.2 421.0 322.8 395.0 266.0 395.0 C209.2 395.0 166.8 421.0 110.0 421.0 A56.0 56.0 0 0 0 110.0 533.0 C166.8 533.0 209.2 507.0 266.0 507.0 C322.8 507.0 365.2 533.0 422.0 533.0 C478.8 533.0 521.2 507.0 578.0 507.0 C634.8 507.0 677.2 533.0 734.0 533.0 C790.8 533.0 833.2 507.0 890.0 507.0 A56.0 56.0 0 0 1 890.0 619.0 C833.2 619.0 790.8 645.0 734.0 645.0 C677.2 645.0 634.8 619.0 578.0 619.0 C521.2 619.0 478.8 645.0 422.0 645.0 C365.2 645.0 322.8 619.0 266.0 619.0 C209.2 619.0 166.8 645.0 110.0 645.0" stroke-width="84"/><path class="estrada__miolo" d="M110.0 85.0 C166.8 85.0 209.2 59.0 266.0 59.0 C322.8 59.0 365.2 85.0 422.0 85.0 C478.8 85.0 521.2 59.0 578.0 59.0 C634.8 59.0 677.2 85.0 734.0 85.0 C790.8 85.0 833.2 59.0 890.0 59.0 A56.0 56.0 0 0 1 890.0 171.0 C833.2 171.0 790.8 197.0 734.0 197.0 C677.2 197.0 634.8 171.0 578.0 171.0 C521.2 171.0 478.8 197.0 422.0 197.0 C365.2 197.0 322.8 171.0 266.0 171.0 C209.2 171.0 166.8 197.0 110.0 197.0 A56.0 56.0 0 0 0 110.0 309.0 C166.8 309.0 209.2 283.0 266.0 283.0 C322.8 283.0 365.2 309.0 422.0 309.0 C478.8 309.0 521.2 283.0 578.0 283.0 C634.8 283.0 677.2 309.0 734.0 309.0 C790.8 309.0 833.2 283.0 890.0 283.0 A56.0 56.0 0 0 1 890.0 395.0 C833.2 395.0 790.8 421.0 734.0 421.0 C677.2 421.0 634.8 395.0 578.0 395.0 C521.2 395.0 478.8 421.0 422.0 421.0 C365.2 421.0 322.8 395.0 266.0 395.0 C209.2 395.0 166.8 421.0 110.0 421.0 A56.0 56.0 0 0 0 110.0 533.0 C166.8 533.0 209.2 507.0 266.0 507.0 C322.8 507.0 365.2 533.0 422.0 533.0 C478.8 533.0 521.2 507.0 578.0 507.0 C634.8 507.0 677.2 533.0 734.0 533.0 C790.8 533.0 833.2 507.0 890.0 507.0 A56.0 56.0 0 0 1 890.0 619.0 C833.2 619.0 790.8 645.0 734.0 645.0 C677.2 645.0 634.8 619.0 578.0 619.0 C521.2 619.0 478.8 645.0 422.0 645.0 C365.2 645.0 322.8 619.0 266.0 619.0 C209.2 619.0 166.8 645.0 110.0 645.0" stroke-width="58"/><g class="estrada__item"><circle cx="136.0" cy="83.3" r="22"/><text class="estrada__n" x="136.0" y="83.3">1</text><text class="estrada__txt" font-size="27"><textPath href="#estrada--larga-t0" startOffset="53.3%" text-anchor="middle">Xixi na cama depois dos 5 anos</textPath></text></g><g class="estrada__item"><circle cx="136.0" cy="195.3" r="22"/><text class="estrada__n" x="136.0" y="195.3">2</text><text class="estrada__txt" font-size="27"><textPath href="#estrada--larga-t1" startOffset="53.3%" text-anchor="middle">Escapes de xixi durante o dia</textPath></text></g><g class="estrada__item"><circle cx="136.0" cy="307.3" r="22"/><text class="estrada__n" x="136.0" y="307.3">3</text><text class="estrada__txt" font-size="27"><textPath href="#estrada--larga-t2" startOffset="53.3%" text-anchor="middle">Segura até o último minuto</textPath></text></g><g class="estrada__item"><circle cx="136.0" cy="419.3" r="22"/><text class="estrada__n" x="136.0" y="419.3">4</text><text class="estrada__txt" font-size="27"><textPath href="#estrada--larga-t3" startOffset="53.3%" text-anchor="middle">Intestino preso ou com dor</textPath></text></g><g class="estrada__item"><circle cx="136.0" cy="531.3" r="22"/><text class="estrada__n" x="136.0" y="531.3">5</text><text class="estrada__txt" font-size="27"><textPath href="#estrada--larga-t4" startOffset="53.3%" text-anchor="middle">Infecção urinária que volta</textPath></text></g><g class="estrada__item"><circle cx="136.0" cy="643.3" r="22"/><text class="estrada__n" x="136.0" y="643.3">6</text><text class="estrada__txt" font-size="27"><textPath href="#estrada--larga-t5" startOffset="53.3%" text-anchor="middle">Medo de dormir fora de casa</textPath></text></g></svg>
+    <svg class="estrada estrada--estreita" viewBox="0 0 520 624" role="img" aria-label="Sinais de alerta"><defs><path id="estrada--estreita-t0" d="M84.0 71.0 C126.7 71.0 158.6 53.0 201.3 53.0 C244.0 53.0 276.0 71.0 318.7 71.0 C361.4 71.0 393.3 53.0 436.0 53.0"/><path id="estrada--estreita-t1" d="M84.0 171.0 C126.7 171.0 158.6 153.0 201.3 153.0 C244.0 153.0 276.0 171.0 318.7 171.0 C361.4 171.0 393.3 153.0 436.0 153.0"/><path id="estrada--estreita-t2" d="M84.0 271.0 C126.7 271.0 158.6 253.0 201.3 253.0 C244.0 253.0 276.0 271.0 318.7 271.0 C361.4 271.0 393.3 253.0 436.0 253.0"/><path id="estrada--estreita-t3" d="M84.0 371.0 C126.7 371.0 158.6 353.0 201.3 353.0 C244.0 353.0 276.0 371.0 318.7 371.0 C361.4 371.0 393.3 353.0 436.0 353.0"/><path id="estrada--estreita-t4" d="M84.0 471.0 C126.7 471.0 158.6 453.0 201.3 453.0 C244.0 453.0 276.0 471.0 318.7 471.0 C361.4 471.0 393.3 453.0 436.0 453.0"/><path id="estrada--estreita-t5" d="M84.0 571.0 C126.7 571.0 158.6 553.0 201.3 553.0 C244.0 553.0 276.0 571.0 318.7 571.0 C361.4 571.0 393.3 553.0 436.0 553.0"/></defs><path class="estrada__sombra" d="M84.0 71.0 C126.7 71.0 158.6 53.0 201.3 53.0 C244.0 53.0 276.0 71.0 318.7 71.0 C361.4 71.0 393.3 53.0 436.0 53.0 A50.0 50.0 0 0 1 436.0 153.0 C393.3 153.0 361.4 171.0 318.7 171.0 C276.0 171.0 244.0 153.0 201.3 153.0 C158.6 153.0 126.7 171.0 84.0 171.0 A50.0 50.0 0 0 0 84.0 271.0 C126.7 271.0 158.6 253.0 201.3 253.0 C244.0 253.0 276.0 271.0 318.7 271.0 C361.4 271.0 393.3 253.0 436.0 253.0 A50.0 50.0 0 0 1 436.0 353.0 C393.3 353.0 361.4 371.0 318.7 371.0 C276.0 371.0 244.0 353.0 201.3 353.0 C158.6 353.0 126.7 371.0 84.0 371.0 A50.0 50.0 0 0 0 84.0 471.0 C126.7 471.0 158.6 453.0 201.3 453.0 C244.0 453.0 276.0 471.0 318.7 471.0 C361.4 471.0 393.3 453.0 436.0 453.0 A50.0 50.0 0 0 1 436.0 553.0 C393.3 553.0 361.4 571.0 318.7 571.0 C276.0 571.0 244.0 553.0 201.3 553.0 C158.6 553.0 126.7 571.0 84.0 571.0" stroke-width="76"/><path class="estrada__tubo" d="M84.0 71.0 C126.7 71.0 158.6 53.0 201.3 53.0 C244.0 53.0 276.0 71.0 318.7 71.0 C361.4 71.0 393.3 53.0 436.0 53.0 A50.0 50.0 0 0 1 436.0 153.0 C393.3 153.0 361.4 171.0 318.7 171.0 C276.0 171.0 244.0 153.0 201.3 153.0 C158.6 153.0 126.7 171.0 84.0 171.0 A50.0 50.0 0 0 0 84.0 271.0 C126.7 271.0 158.6 253.0 201.3 253.0 C244.0 253.0 276.0 271.0 318.7 271.0 C361.4 271.0 393.3 253.0 436.0 253.0 A50.0 50.0 0 0 1 436.0 353.0 C393.3 353.0 361.4 371.0 318.7 371.0 C276.0 371.0 244.0 353.0 201.3 353.0 C158.6 353.0 126.7 371.0 84.0 371.0 A50.0 50.0 0 0 0 84.0 471.0 C126.7 471.0 158.6 453.0 201.3 453.0 C244.0 453.0 276.0 471.0 318.7 471.0 C361.4 471.0 393.3 453.0 436.0 453.0 A50.0 50.0 0 0 1 436.0 553.0 C393.3 553.0 361.4 571.0 318.7 571.0 C276.0 571.0 244.0 553.0 201.3 553.0 C158.6 553.0 126.7 571.0 84.0 571.0" stroke-width="76"/><path class="estrada__miolo" d="M84.0 71.0 C126.7 71.0 158.6 53.0 201.3 53.0 C244.0 53.0 276.0 71.0 318.7 71.0 C361.4 71.0 393.3 53.0 436.0 53.0 A50.0 50.0 0 0 1 436.0 153.0 C393.3 153.0 361.4 171.0 318.7 171.0 C276.0 171.0 244.0 153.0 201.3 153.0 C158.6 153.0 126.7 171.0 84.0 171.0 A50.0 50.0 0 0 0 84.0 271.0 C126.7 271.0 158.6 253.0 201.3 253.0 C244.0 253.0 276.0 271.0 318.7 271.0 C361.4 271.0 393.3 253.0 436.0 253.0 A50.0 50.0 0 0 1 436.0 353.0 C393.3 353.0 361.4 371.0 318.7 371.0 C276.0 371.0 244.0 353.0 201.3 353.0 C158.6 353.0 126.7 371.0 84.0 371.0 A50.0 50.0 0 0 0 84.0 471.0 C126.7 471.0 158.6 453.0 201.3 453.0 C244.0 453.0 276.0 471.0 318.7 471.0 C361.4 471.0 393.3 453.0 436.0 453.0 A50.0 50.0 0 0 1 436.0 553.0 C393.3 553.0 361.4 571.0 318.7 571.0 C276.0 571.0 244.0 553.0 201.3 553.0 C158.6 553.0 126.7 571.0 84.0 571.0" stroke-width="53"/><g class="estrada__item"><circle cx="110.0" cy="68.9" r="17"/><text class="estrada__n" x="110.0" y="68.9">1</text><text class="estrada__txt" font-size="20"><textPath href="#estrada--estreita-t0" startOffset="57.4%" text-anchor="middle">Xixi na cama depois dos 5 anos</textPath></text></g><g class="estrada__item"><circle cx="110.0" cy="168.9" r="17"/><text class="estrada__n" x="110.0" y="168.9">2</text><text class="estrada__txt" font-size="20"><textPath href="#estrada--estreita-t1" startOffset="57.4%" text-anchor="middle">Escapes de xixi durante o dia</textPath></text></g><g class="estrada__item"><circle cx="110.0" cy="268.9" r="17"/><text class="estrada__n" x="110.0" y="268.9">3</text><text class="estrada__txt" font-size="20"><textPath href="#estrada--estreita-t2" startOffset="57.4%" text-anchor="middle">Segura até o último minuto</textPath></text></g><g class="estrada__item"><circle cx="110.0" cy="368.9" r="17"/><text class="estrada__n" x="110.0" y="368.9">4</text><text class="estrada__txt" font-size="20"><textPath href="#estrada--estreita-t3" startOffset="57.4%" text-anchor="middle">Intestino preso ou com dor</textPath></text></g><g class="estrada__item"><circle cx="110.0" cy="468.9" r="17"/><text class="estrada__n" x="110.0" y="468.9">5</text><text class="estrada__txt" font-size="20"><textPath href="#estrada--estreita-t4" startOffset="57.4%" text-anchor="middle">Infecção urinária que volta</textPath></text></g><g class="estrada__item"><circle cx="110.0" cy="568.9" r="17"/><text class="estrada__n" x="110.0" y="568.9">6</text><text class="estrada__txt" font-size="20"><textPath href="#estrada--estreita-t5" startOffset="57.4%" text-anchor="middle">Medo de dormir fora de casa</textPath></text></g></svg>
+    </div>
   </div>
 </section>
 
-<!-- ===================== 3. O QUE EU TRATO ===================== -->
+<!-- ===================== 4. O QUE EU TRATO ===================== -->
 <section class="atend" id="atendimentos">
   <div class="wrap">
     <div class="giros__cab reveal">
-      <img class="giros__gota" src="assets/img/gota.webp" alt="" width="437" height="420">
       <h2>Cada cartão <em>esconde</em> um pouco do cuidado</h2>
     </div>
 
@@ -169,18 +185,14 @@
         <div class="giro__int">
           <div class="giro__face giro__frente">
             <svg class="giro__arte" viewBox="0 0 200 150" aria-hidden="true">
-              <defs><linearGradient id="g-lua" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#FFD978"/><stop offset="1" stop-color="#EE9C12"/></linearGradient>
-              <linearGradient id="g-nuvem" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff"/><stop offset="1" stop-color="#E4DEF4"/></linearGradient></defs>
-              <g fill="#fff"><path d="M150 26l3 7 7 3-7 3-3 7-3-7-7-3 7-3z"/><path d="M34 40l2 5 5 2-5 2-2 5-2-5-5-2 5-2z"/><circle cx="170" cy="60" r="2.4"/><circle cx="52" cy="20" r="2"/></g>
-              <path d="M98.3 28A46 46 0 1 0 143.7 88.5 38 38 0 0 1 98.3 28z" fill="url(#g-lua)" stroke="#5B3A22" stroke-width="2.6" stroke-linejoin="round"/>
-              <path d="M74 52a36 36 0 0 0 0 38" fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round" opacity=".55"/>
-              <path d="M66 84q5 4 10 0M84 90q5 4 10 0" fill="none" stroke="#5B3A22" stroke-width="2.6" stroke-linecap="round"/>
-              <path d="M76 101q4 3 8 0" fill="none" stroke="#5B3A22" stroke-width="2.4" stroke-linecap="round"/>
-              <circle cx="64" cy="94" r="5" fill="#F08F7C" opacity=".55"/><circle cx="96" cy="100" r="5" fill="#F08F7C" opacity=".55"/>
-              <path d="M112 118a13 13 0 0 1 12-15 17 17 0 0 1 31 3 11 11 0 0 1 3 22h-36a11 11 0 0 1-10-10z" fill="url(#g-nuvem)" stroke="#5B3A22" stroke-width="2.6" stroke-linejoin="round"/>
-              <text x="132" y="46" font-family="Fraunces,serif" font-size="17" font-style="italic" font-weight="600" fill="#6E62A8">z</text>
-              <text x="146" y="34" font-family="Fraunces,serif" font-size="12" font-style="italic" font-weight="600" fill="#6E62A8">z</text>
-            </svg>
+<rect x="34" y="108" width="132" height="30" rx="15" fill="#C9D8F5" stroke="#7A2E3E" stroke-width="4"/>
+<path d="M48 116h104" stroke="#E6EEFC" stroke-width="5" stroke-linecap="round"/>
+<path d="M140.9 89.7A52 52 0 1 1 89.8 20.0A44 44 0 0 0 140.9 89.7z" fill="#FFC94A" stroke="#7A2E3E" stroke-width="4" stroke-linejoin="round"/>
+<path d="M126.6 95.8A42 42 0 1 1 79.7 31.8A46 46 0 0 0 126.6 95.8z" fill="#FFE08A"/>
+<path d="M54.4 80.0q5.1 4.2 10.2 0M71.4 80.0q5.1 4.2 10.2 0" fill="none" stroke="#7A2E3E" stroke-width="2.5" stroke-linecap="round"/><path d="M63.8 87.7q4.2 4.2 8.5 0" fill="none" stroke="#7A2E3E" stroke-width="2.4" stroke-linecap="round"/><ellipse cx="51.9" cy="86.8" rx="6.0" ry="3.9" fill="#F2545B" opacity=".55"/><ellipse cx="84.2" cy="86.8" rx="6.0" ry="3.9" fill="#F2545B" opacity=".55"/>
+<path d="M150 31q1.5 7.5 9 9q-7.5 1.5 -9 9q-1.5 -7.5 -9 -9q7.5 -1.5 9 -9z" fill="#FFC94A"/><path d="M170 60.6q0.8999999999999999 4.5 5.3999999999999995 5.3999999999999995q-4.5 0.8999999999999999 -5.3999999999999995 5.3999999999999995q-0.8999999999999999 -4.5 -5.3999999999999995 -5.3999999999999995q4.5 -0.8999999999999999 5.3999999999999995 -5.3999999999999995z" fill="#FFC94A"/><path d="M128 17.05q0.8250000000000001 4.125 4.95 4.95q-4.125 0.8250000000000001 -4.95 4.95q-0.8250000000000001 -4.125 -4.95 -4.95q4.125 -0.8250000000000001 4.95 -4.95z" fill="#FFC94A"/>
+<path d="M150 40" />
+</svg>
             <h3>Enurese noturna</h3>
             <span class="giro__dica"><svg aria-hidden="true"><use href="#virar"/></svg>virar</span>
           </div>
@@ -192,29 +204,15 @@
         </div>
       </article>
 
-      <article class="giro reveal" tabindex="0" aria-label="Incontinência diurna. Toque para ler mais" style="--fundo:#FFF0D0;--tom:#B77908">
+      <article class="giro reveal" tabindex="0" aria-label="Incontinência urinária. Toque para ler mais" style="--fundo:#FFF0D0;--tom:#B77908">
         <div class="giro__int">
           <div class="giro__face giro__frente">
-            <svg class="giro__arte" viewBox="0 0 200 150" aria-hidden="true">
-              <defs><radialGradient id="g-bex" cx=".38" cy=".32" r=".8"><stop offset="0" stop-color="#FFD3C6"/><stop offset=".6" stop-color="#F6A592"/><stop offset="1" stop-color="#E67F6C"/></radialGradient>
-              <linearGradient id="g-agua" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#B8E6F2"/><stop offset="1" stop-color="#4FB0CB"/></linearGradient></defs>
-              <g fill="none" stroke-linecap="round"><path d="M66 50c-12-8-16-22-10-36M134 50c12-8 16-22 10-36" stroke="#5B3A22" stroke-width="10"/><path d="M66 50c-12-8-16-22-10-36M134 50c12-8 16-22 10-36" stroke="#F6A592" stroke-width="5.4"/></g>
-              <path d="M100 30c-30 0-48 22-48 50 0 26 20 44 40 48v8h16v-8c20-4 40-22 40-48 0-28-18-50-48-50z" fill="url(#g-bex)" stroke="#5B3A22" stroke-width="2.6" stroke-linejoin="round"/>
-              <path d="M64 64c4-14 16-23 28-24" fill="none" stroke="#fff" stroke-width="5" stroke-linecap="round" opacity=".7"/>
-              <ellipse cx="86" cy="80" rx="5" ry="6" fill="#5B3A22"/><ellipse cx="114" cy="80" rx="5" ry="6" fill="#5B3A22"/>
-              <circle cx="88" cy="77.6" r="1.8" fill="#fff"/><circle cx="116" cy="77.6" r="1.8" fill="#fff"/>
-              <path d="M92 93q8 7 16 0" fill="none" stroke="#5B3A22" stroke-width="2.6" stroke-linecap="round"/>
-              <circle cx="75" cy="92" r="6" fill="#E0614E" opacity=".35"/><circle cx="125" cy="92" r="6" fill="#E0614E" opacity=".35"/>
-              <path d="M162 90c-7 9-10 14-10 18a10 10 0 0 0 20 0c0-4-3-9-10-18z" fill="url(#g-agua)" stroke="#5B3A22" stroke-width="2.4" stroke-linejoin="round"/>
-              <path d="M158 106a4 4 0 0 0 3 5" fill="none" stroke="#fff" stroke-width="2.4" stroke-linecap="round"/>
-              <path d="M176 120c-4 5-6 8-6 10a6 6 0 0 0 12 0c0-2-2-5-6-10z" fill="url(#g-agua)" stroke="#5B3A22" stroke-width="2.2" stroke-linejoin="round"/>
-              <path d="M34 38l2.6 6 6 2.6-6 2.6L34 55l-2.6-5.8-6-2.6 6-2.6z" fill="#F2A81D"/>
-            </svg>
-            <h3>Incontinência diurna</h3>
+            <div class="giro__arte giro__arte--img"><img src="assets/img/gota-bexiga-cheia.webp" alt="" width="363" height="286" loading="lazy"></div>
+            <h3>Incontinência urinária</h3>
             <span class="giro__dica"><svg aria-hidden="true"><use href="#virar"/></svg>virar</span>
           </div>
           <div class="giro__face giro__verso">
-            <h3>Incontinência diurna</h3>
+            <h3>Incontinência urinária</h3>
             <p>Escapes durante o dia, vontade que chega de repente. Trabalho o controle da bexiga e a rotina do banheiro.</p>
             <span class="giro__tag">Trato urinário</span>
           </div>
@@ -225,18 +223,15 @@
         <div class="giro__int">
           <div class="giro__face giro__frente">
             <svg class="giro__arte" viewBox="0 0 200 150" aria-hidden="true">
-              <defs><linearGradient id="g-apple" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#BFE3B5"/><stop offset="1" stop-color="#6FB073"/></linearGradient></defs>
-              <path d="M38 32H146a21 21 0 0 1 0 42H58a21 21 0 0 0 0 42H136" fill="none" stroke="#5B3A22" stroke-width="27" stroke-linecap="round" stroke-linejoin="round"/>
-              <path d="M38 32H146a21 21 0 0 1 0 42H58a21 21 0 0 0 0 42H136" fill="none" stroke="#EE9C7E" stroke-width="21.6" stroke-linecap="round" stroke-linejoin="round"/>
-              <path d="M44 27H138M68 69H140" fill="none" stroke="#fff" stroke-width="3.6" stroke-linecap="round" opacity=".55"/>
-              <path d="M40 38H140M60 80H136M62 122H130" fill="none" stroke="#C9643C" stroke-width="3" stroke-linecap="round" opacity=".25"/>
-              <ellipse cx="92" cy="72" rx="4" ry="4.8" fill="#5B3A22"/><ellipse cx="110" cy="72" rx="4" ry="4.8" fill="#5B3A22"/>
-              <circle cx="93.4" cy="70.4" r="1.4" fill="#fff"/><circle cx="111.4" cy="70.4" r="1.4" fill="#fff"/>
-              <path d="M96 80q5 4 10 0" fill="none" stroke="#5B3A22" stroke-width="2.4" stroke-linecap="round"/>
-              <circle cx="168" cy="118" r="15" fill="url(#g-apple)" stroke="#5B3A22" stroke-width="2.4"/>
-              <path d="M168 103c1-6 6-10 12-10-1 7-6 10-12 10z" fill="#5E9E62" stroke="#5B3A22" stroke-width="2" stroke-linejoin="round"/>
-              <path d="M159 112a9 9 0 0 1 6-5" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" opacity=".7"/>
-            </svg>
+<path d="M82 54H116Q126 54 126 64Q126 74 116 74H86Q76 74 76 84Q76 94 86 94H118" fill="none" stroke="#7A2E3E" stroke-width="15" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M82 54H116Q126 54 126 64Q126 74 116 74H86Q76 74 76 84Q76 94 86 94H118" fill="none" stroke="#FFC2B4" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M46 126V56Q46 24 78 24H122Q154 24 154 56V96Q154 120 130 120H104" fill="none" stroke="#7A2E3E" stroke-width="34" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M46 126V56Q46 24 78 24H122Q154 24 154 56V96Q154 120 130 120H104" fill="none" stroke="#F58C7A" stroke-width="26" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M40 112V58Q40 38 58 32" fill="none" stroke="#FFC2B4" stroke-width="5" stroke-linecap="round"/>
+<path d="M58 46" />
+<path d="M86.9 20.0q4.9 4.1 9.8 0M103.3 20.0q4.9 4.1 9.8 0" fill="none" stroke="#7A2E3E" stroke-width="2.5" stroke-linecap="round"/><path d="M95.9 27.4q4.1 4.1 8.2 0" fill="none" stroke="#7A2E3E" stroke-width="2.3" stroke-linecap="round"/><ellipse cx="84.4" cy="26.6" rx="5.7" ry="3.8" fill="#F2545B" opacity=".55"/><ellipse cx="115.6" cy="26.6" rx="5.7" ry="3.8" fill="#F2545B" opacity=".55"/>
+<path d="M170 32.8q1.2000000000000002 6.0 7.2 7.2q-6.0 1.2000000000000002 -7.2 7.2q-1.2000000000000002 -6.0 -7.2 -7.2q6.0 -1.2000000000000002 7.2 -7.2z" fill="#F2A81D"/><path d="M26 31.05q0.8250000000000001 4.125 4.95 4.95q-4.125 0.8250000000000001 -4.95 4.95q-0.8250000000000001 -4.125 -4.95 -4.95q4.125 -0.8250000000000001 4.95 -4.95z" fill="#F2A81D"/>
+</svg>
             <h3>Constipação</h3>
             <span class="giro__dica"><svg aria-hidden="true"><use href="#virar"/></svg>virar</span>
           </div>
@@ -251,21 +246,7 @@
       <article class="giro reveal" tabindex="0" aria-label="Infecção urinária de repetição. Toque para ler mais" style="--fundo:#DCEEF0;--tom:#3F8796">
         <div class="giro__int">
           <div class="giro__face giro__frente">
-            <svg class="giro__arte" viewBox="0 0 200 150" aria-hidden="true">
-              <defs><radialGradient id="g-bex2" cx=".38" cy=".32" r=".8"><stop offset="0" stop-color="#FFD3C6"/><stop offset=".6" stop-color="#F6A592"/><stop offset="1" stop-color="#E67F6C"/></radialGradient>
-              <linearGradient id="g-esc" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff"/><stop offset="1" stop-color="#DDF0F4"/></linearGradient></defs>
-              <g fill="none" stroke-linecap="round"><path d="M52 52c-10-8-13-20-8-32M112 52c10-8 13-20 8-32" stroke="#5B3A22" stroke-width="9.4"/><path d="M52 52c-10-8-13-20-8-32M112 52c10-8 13-20 8-32" stroke="#F6A592" stroke-width="5"/></g>
-              <path d="M82 34c-27 0-43 20-43 45 0 23 18 40 36 43v10h14v-10c18-3 36-20 36-43 0-25-16-45-43-45z" fill="url(#g-bex2)" stroke="#5B3A22" stroke-width="2.6" stroke-linejoin="round"/>
-              <path d="M50 66c4-13 14-21 25-22" fill="none" stroke="#fff" stroke-width="4.6" stroke-linecap="round" opacity=".7"/>
-              <ellipse cx="70" cy="80" rx="4.4" ry="5.4" fill="#5B3A22"/><ellipse cx="94" cy="80" rx="4.4" ry="5.4" fill="#5B3A22"/>
-              <circle cx="71.6" cy="77.8" r="1.6" fill="#fff"/><circle cx="95.6" cy="77.8" r="1.6" fill="#fff"/>
-              <path d="M76 92q6 5 12 0" fill="none" stroke="#5B3A22" stroke-width="2.4" stroke-linecap="round"/>
-              <circle cx="60" cy="91" r="5" fill="#E0614E" opacity=".35"/>
-              <path d="M144 56l27 10v21c0 18-12 30-27 34-15-4-27-16-27-34V66z" fill="url(#g-esc)" stroke="#5B3A22" stroke-width="2.6" stroke-linejoin="round"/>
-              <path d="M144 64l19 7v15c0 13-8 22-19 25" fill="none" stroke="#8FC9D4" stroke-width="3" stroke-linecap="round" opacity=".8"/>
-              <path d="M132 88l8 8 16-17" fill="none" stroke="#3F8796" stroke-width="4.6" stroke-linecap="round" stroke-linejoin="round"/>
-              <g fill="#fff"><circle cx="178" cy="36" r="3"/><circle cx="28" cy="120" r="2.4"/></g>
-            </svg>
+            <div class="giro__arte giro__arte--img"><img src="assets/img/gota-bexiga.webp" alt="" width="364" height="287" loading="lazy"><svg class="giro__escudo" viewBox="0 0 40 46" aria-hidden="true"><path d="M20 3l15 6v12c0 10-6.5 17.5-15 21C11.5 38.5 5 31 5 21V9z" fill="#8FD0E2" stroke="#7A2E3E" stroke-width="3" stroke-linejoin="round"/><path d="M20 9l10 4v8c0 7-4.4 12.4-10 15z" fill="#C4EBF4"/><path d="M13.5 22l4.5 4.5 8.5-9" fill="none" stroke="#7A2E3E" stroke-width="3.4" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
             <h3>Infecção urinária de repetição</h3>
             <span class="giro__dica"><svg aria-hidden="true"><use href="#virar"/></svg>virar</span>
           </div>
@@ -281,20 +262,16 @@
         <div class="giro__int">
           <div class="giro__face giro__frente">
             <svg class="giro__arte" viewBox="0 0 200 150" aria-hidden="true">
-              <defs><linearGradient id="g-pen" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff"/><stop offset="1" stop-color="#E9F1E4"/></linearGradient>
-              <linearGradient id="g-ass" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFC94F"/><stop offset="1" stop-color="#EE9C12"/></linearGradient></defs>
-              <path d="M48 84V44a13 13 0 0 1 26 0v40z" fill="url(#g-ass)" stroke="#5B3A22" stroke-width="2.6" stroke-linejoin="round"/>
-              <path d="M55 46a6 6 0 0 1 6-6" fill="none" stroke="#fff" stroke-width="3.4" stroke-linecap="round" opacity=".7"/>
-              <path d="M52 84h100l-7 36a13 13 0 0 1-13 10H72a13 13 0 0 1-13-10z" fill="url(#g-pen)" stroke="#5B3A22" stroke-width="2.6" stroke-linejoin="round"/>
-              <rect x="44" y="76" width="114" height="12" rx="6" fill="url(#g-ass)" stroke="#5B3A22" stroke-width="2.6"/>
-              <rect x="56" y="79" width="70" height="3" rx="1.5" fill="#fff" opacity=".6"/>
-              <ellipse cx="94" cy="104" rx="4" ry="4.8" fill="#5B3A22"/><ellipse cx="116" cy="104" rx="4" ry="4.8" fill="#5B3A22"/>
-              <circle cx="95.4" cy="102.4" r="1.4" fill="#fff"/><circle cx="117.4" cy="102.4" r="1.4" fill="#fff"/>
-              <path d="M100 113q5 4 10 0" fill="none" stroke="#5B3A22" stroke-width="2.4" stroke-linecap="round"/>
-              <circle cx="84" cy="112" r="5" fill="#F08F7C" opacity=".55"/><circle cx="126" cy="112" r="5" fill="#F08F7C" opacity=".55"/>
-              <g fill="#F2A81D"><path d="M40 40l3 7 7 3-7 3-3 7-3-7-7-3 7-3z"/><path d="M160 36l2.4 5.6 5.6 2.4-5.6 2.4-2.4 5.6-2.4-5.6-5.6-2.4 5.6-2.4z"/></g>
-              <circle cx="162" cy="92" r="3" fill="#fff"/><circle cx="36" cy="100" r="2.4" fill="#fff"/>
-            </svg>
+<ellipse cx="100" cy="140" rx="58" ry="6" fill="#7A2E3E" opacity=".12"/>
+<path d="M126 70V36Q126 22 140 22H148Q160 22 160 36V70" fill="#8FD0E2" stroke="#7A2E3E" stroke-width="4" stroke-linejoin="round"/>
+<path d="M134 64V38Q134 30 142 30H146Q152 30 152 38V64" fill="#C4EBF4"/>
+<path d="M54 76H150L142 120Q139 134 125 134H79Q65 134 62 120Z" fill="#8FD0E2" stroke="#7A2E3E" stroke-width="4" stroke-linejoin="round"/>
+<path d="M70 86H136L131 116Q129 124 120 124H84Q75 124 73 116Z" fill="#C4EBF4"/>
+<rect x="40" y="62" width="122" height="18" rx="9" fill="#FFE08A" stroke="#7A2E3E" stroke-width="4"/>
+<path d="M52 68H104" stroke="#FFF3C4" stroke-width="4" stroke-linecap="round"/>
+<path d="M88.4 98.0q5.1 4.2 10.2 0M105.4 98.0q5.1 4.2 10.2 0" fill="none" stroke="#7A2E3E" stroke-width="2.5" stroke-linecap="round"/><path d="M97.8 105.7q4.2 4.2 8.5 0" fill="none" stroke="#7A2E3E" stroke-width="2.4" stroke-linecap="round"/><ellipse cx="85.8" cy="104.8" rx="6.0" ry="3.9" fill="#F2545B" opacity=".55"/><ellipse cx="118.2" cy="104.8" rx="6.0" ry="3.9" fill="#F2545B" opacity=".55"/>
+<path d="M178 85.25q1.125 5.625 6.75 6.75q-5.625 1.125 -6.75 6.75q-1.125 -5.625 -6.75 -6.75q5.625 -1.125 6.75 -6.75z" fill="#F2A81D"/><path d="M26 34.6q0.8999999999999999 4.5 5.3999999999999995 5.3999999999999995q-4.5 0.8999999999999999 -5.3999999999999995 5.3999999999999995q-0.8999999999999999 -4.5 -5.3999999999999995 -5.3999999999999995q4.5 -0.8999999999999999 5.3999999999999995 -5.3999999999999995z" fill="#F2A81D"/>
+</svg>
             <h3>Desfralde</h3>
             <span class="giro__dica"><svg aria-hidden="true"><use href="#virar"/></svg>virar</span>
           </div>
@@ -310,19 +287,16 @@
         <div class="giro__int">
           <div class="giro__face giro__frente">
             <svg class="giro__arte" viewBox="0 0 200 150" aria-hidden="true">
-              <defs><linearGradient id="g-b1" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FFC94F"/><stop offset="1" stop-color="#EE9C12"/></linearGradient>
-              <linearGradient id="g-b2" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#B5E0EA"/><stop offset="1" stop-color="#6FB3C2"/></linearGradient>
-              <linearGradient id="g-b3" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#FBC3B5"/><stop offset="1" stop-color="#EC8D79"/></linearGradient></defs>
-              <rect x="44" y="90" width="48" height="46" rx="10" fill="url(#g-b1)" stroke="#5B3A22" stroke-width="2.6"/>
-              <circle cx="68" cy="113" r="10" fill="#fff" stroke="#5B3A22" stroke-width="2.2"/>
-              <rect x="100" y="90" width="48" height="46" rx="10" fill="url(#g-b2)" stroke="#5B3A22" stroke-width="2.6"/>
-              <path d="M124 101l12 21h-24z" fill="#fff" stroke="#5B3A22" stroke-width="2.2" stroke-linejoin="round"/>
-              <rect x="72" y="40" width="48" height="46" rx="10" fill="url(#g-b3)" stroke="#5B3A22" stroke-width="2.6"/>
-              <path d="M96 75s-14-7-14-16a7 7 0 0 1 14-2 7 7 0 0 1 14 2c0 9-14 16-14 16z" fill="#fff" stroke="#5B3A22" stroke-width="2.2" stroke-linejoin="round"/>
-              <path d="M50 96h18M106 96h18M78 46h18" stroke="#fff" stroke-width="3" stroke-linecap="round" opacity=".6"/>
-              <path d="M156 42l3 7 7 3-7 3-3 7-3-7-7-3 7-3z" fill="#F2A81D"/>
-              <circle cx="40" cy="58" r="3" fill="#fff"/>
-            </svg>
+<path d="M106 118Q108 134 120 140" fill="none" stroke="#7A2E3E" stroke-width="16" stroke-linecap="round"/>
+<path d="M106 118Q108 134 120 140" fill="none" stroke="#C7AEF0" stroke-width="8" stroke-linecap="round"/>
+<g fill="#7A2E3E" stroke="#7A2E3E" stroke-width="8"><circle cx="72" cy="66" r="26"/><circle cx="98" cy="50" r="28"/><circle cx="128" cy="54" r="27"/><circle cx="148" cy="78" r="23"/><circle cx="126" cy="98" r="27"/><circle cx="92" cy="100" r="27"/><circle cx="64" cy="90" r="21"/></g>
+<g fill="#C7AEF0"><circle cx="72" cy="66" r="26"/><circle cx="98" cy="50" r="28"/><circle cx="128" cy="54" r="27"/><circle cx="148" cy="78" r="23"/><circle cx="126" cy="98" r="27"/><circle cx="92" cy="100" r="27"/><circle cx="64" cy="90" r="21"/></g>
+<path d="M100 32V124" stroke="#7A2E3E" stroke-width="3.4" stroke-linecap="round" opacity=".55"/>
+<path d="M66 52Q78 58 74 70M132 40Q124 50 134 58M152 72Q142 80 150 92M72 112Q84 104 80 94M124 120Q120 108 130 102" fill="none" stroke="#9B7BD8" stroke-width="3.4" stroke-linecap="round"/>
+<path d="M60 58Q66 44 82 42" fill="none" stroke="#E6DAFB" stroke-width="5" stroke-linecap="round"/>
+<path d="M85.6 80.0q5.4 4.5 10.8 0M103.6 80.0q5.4 4.5 10.8 0" fill="none" stroke="#7A2E3E" stroke-width="2.7" stroke-linecap="round"/><path d="M95.5 88.1q4.5 4.5 9.0 0" fill="none" stroke="#7A2E3E" stroke-width="2.5" stroke-linecap="round"/><ellipse cx="82.9" cy="87.2" rx="6.3" ry="4.1" fill="#F2545B" opacity=".55"/><ellipse cx="117.1" cy="87.2" rx="6.3" ry="4.1" fill="#F2545B" opacity=".55"/>
+<path d="M178 36.8q1.2000000000000002 6.0 7.2 7.2q-6.0 1.2000000000000002 -7.2 7.2q-1.2000000000000002 -6.0 -7.2 -7.2q6.0 -1.2000000000000002 7.2 -7.2z" fill="#F2A81D"/><path d="M24 102.6q0.8999999999999999 4.5 5.3999999999999995 5.3999999999999995q-4.5 0.8999999999999999 -5.3999999999999995 5.3999999999999995q-0.8999999999999999 -4.5 -5.3999999999999995 -5.3999999999999995q4.5 -0.8999999999999999 5.3999999999999995 -5.3999999999999995z" fill="#F2A81D"/>
+</svg>
             <h3>Condições neurológicas</h3>
             <span class="giro__dica"><svg aria-hidden="true"><use href="#virar"/></svg>virar</span>
           </div>
@@ -360,31 +334,30 @@
   <div class="wrap">
     <div class="secao-cab reveal">
       <h2>Com a uroterapia, a criança aprende como <em>o próprio corpo</em> funciona</h2>
-      <p class="secao-lead">Tratamento sem cirurgia e sem remédio. É a base do que faço no consultório.</p>
     </div>
 
     <ol class="passos">
       <li class="passo reveal">
         <span class="passo__n">01</span>
-        <svg class="passo__ico" viewBox="0 0 48 48" aria-hidden="true"><path d="M24 8c-10 0-16 7-16 16 0 8 6 14 13 15v3h6v-3c7-1 13-7 13-15 0-9-6-16-16-16z" fill="none" stroke="currentColor" stroke-width="2.4"/><path d="M11 27c4 2 8-2 13 0s9 2 13 0" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+        <svg class="passo__ico" viewBox="0 0 48 48" aria-hidden="true"><path d="M14 15c-3-2-4-6-2.5-9M34 15c3-2 4-6 2.5-9" fill="none" stroke="#7A2E3E" stroke-width="5.4" stroke-linecap="round"/><path d="M14 15c-3-2-4-6-2.5-9M34 15c3-2 4-6 2.5-9" fill="none" stroke="#F58C7A" stroke-width="2.4" stroke-linecap="round"/><path d="M24 10c-9 0-14.5 6.5-14.5 14.5 0 7.5 6 12.5 11.5 13.5v4h6v-4c5.5-1 11.5-6 11.5-13.5C38.5 16.5 33 10 24 10z" fill="#F58C7A" stroke="#7A2E3E" stroke-width="2.4" stroke-linejoin="round"/><path d="M24 15c-6 0-10 4.5-10 10 0 5 4 8.5 10 8.5s10-3.5 10-8.5c0-5.5-4-10-10-10z" fill="#FFB3A1"/><path d="M18.5 24.5q1.8 1.6 3.6 0M25.9 24.5q1.8 1.6 3.6 0M22.4 28.4q1.6 1.3 3.2 0" fill="none" stroke="#7A2E3E" stroke-width="1.6" stroke-linecap="round"/></svg>
         <h3>Entende a bexiga</h3>
         <p>Como ela enche e esvazia.</p>
       </li>
       <li class="passo reveal">
         <span class="passo__n">02</span>
-        <svg class="passo__ico" viewBox="0 0 48 48" aria-hidden="true"><path d="M14 32V22a10 10 0 0 1 20 0v10l3 4H11z" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linejoin="round"/><path d="M20 40a4 4 0 0 0 8 0M24 8v4" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+        <svg class="passo__ico" viewBox="0 0 48 48" aria-hidden="true"><path d="M24 7a2.5 2.5 0 0 1 2.5 2.5v.7c5.5 1.2 9 5.8 9 11.8v7l3 4.5H9.5l3-4.5v-7c0-6 3.5-10.6 9-11.8v-.7A2.5 2.5 0 0 1 24 7z" fill="#FFC94A" stroke="#7A2E3E" stroke-width="2.4" stroke-linejoin="round"/><path d="M16.5 20.5c.6-3 2.4-5 5-6" fill="none" stroke="#FFF3C4" stroke-width="2.6" stroke-linecap="round"/><path d="M19.5 37a4.5 4.5 0 0 0 9 0z" fill="#F58C7A" stroke="#7A2E3E" stroke-width="2.4" stroke-linejoin="round"/><path d="M5 14q-2 5 0 10M43 14q2 5 0 10" fill="none" stroke="#F58C7A" stroke-width="2.6" stroke-linecap="round"/></svg>
         <h3>Reconhece a vontade</h3>
         <p>Antes da urgência chegar.</p>
       </li>
       <li class="passo reveal">
         <span class="passo__n">03</span>
-        <svg class="passo__ico" viewBox="0 0 48 48" aria-hidden="true"><rect x="9" y="16" width="30" height="7" rx="3.5" fill="none" stroke="currentColor" stroke-width="2.4"/><path d="M14 23l-3 16M34 23l3 16M16 32h16" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+        <svg class="passo__ico" viewBox="0 0 48 48" aria-hidden="true"><rect x="28" y="6" width="12" height="18" rx="3.5" fill="#C4EBF4" stroke="#7A2E3E" stroke-width="2.4"/><path d="M12 28H38Q38 38 30 40V43H20V40Q12 38 12 28Z" fill="#8FD0E2" stroke="#7A2E3E" stroke-width="2.4" stroke-linejoin="round"/><rect x="9" y="22" width="32" height="7" rx="3.5" fill="#FFC94A" stroke="#7A2E3E" stroke-width="2.4"/><path d="M3 37h14M5 37v6M15 37v6" fill="none" stroke="#7A2E3E" stroke-width="2.6" stroke-linecap="round"/><rect x="2" y="34" width="16" height="5" rx="2.5" fill="#F58C7A" stroke="#7A2E3E" stroke-width="2.2"/></svg>
         <h3>Senta do jeito certo</h3>
         <p>Pés apoiados, corpo solto.</p>
       </li>
       <li class="passo reveal">
         <span class="passo__n">04</span>
-        <svg class="passo__ico" viewBox="0 0 48 48" aria-hidden="true"><path d="M20 9c-6 9-10 15-10 20a10 10 0 0 0 20 0c0-5-4-11-10-20z" fill="none" stroke="currentColor" stroke-width="2.4"/><path d="M30 38c8 0 11-7 10-16-8 0-12 5-11 12M31 34l6-6" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/></svg>
+        <svg class="passo__ico" viewBox="0 0 48 48" aria-hidden="true"><rect x="7" y="10" width="34" height="31" rx="6" fill="#FFF3E6" stroke="#7A2E3E" stroke-width="2.4"/><path d="M7 16a6 6 0 0 1 6-6h22a6 6 0 0 1 6 6v3H7z" fill="#F58C7A" stroke="#7A2E3E" stroke-width="2.4" stroke-linejoin="round"/><path d="M16 6v7M32 6v7" stroke="#7A2E3E" stroke-width="2.6" stroke-linecap="round"/><path d="M24 23.5l2.1 4.3 4.7.7-3.4 3.3.8 4.7-4.2-2.2-4.2 2.2.8-4.7-3.4-3.3 4.7-.7z" fill="#FFC94A" stroke="#7A2E3E" stroke-width="1.8" stroke-linejoin="round"/></svg>
         <h3>Organiza a rotina</h3>
         <p>Água, comida e intestino.</p>
       </li>

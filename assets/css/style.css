@@ -325,12 +325,12 @@ section{position:relative}
 /* ---------------- 2. O Gota ---------------- */
 .gota{
   position:relative;z-index:1;
-  padding:clamp(70px,8vw,110px) 0 clamp(110px,11vw,150px);
+  padding:clamp(60px,7vw,96px) 0;
   background:
     radial-gradient(60% 70% at 15% 40%,rgba(255,255,255,.75),transparent 70%),
     linear-gradient(180deg,#E6F3F7,#EEF5F2);
-  border-radius:48px 48px 0 0;margin-top:-48px;
-  box-shadow:0 -1px 0 rgba(255,255,255,.8),0 -30px 60px -40px rgba(30,80,110,.3);
+  border-radius:48px;margin:0 clamp(0px,2vw,24px) clamp(40px,5vw,70px);
+  box-shadow:inset 0 1px 0 rgba(255,255,255,.8),0 30px 60px -40px rgba(30,80,110,.35);
 }
 .gota__grid{display:grid;grid-template-columns:1.05fr .95fr;gap:clamp(32px,5vw,72px);align-items:center}
 .gota__palco{margin:0;text-align:center}
@@ -395,11 +395,11 @@ section{position:relative}
 .giro__int{
   position:relative;width:100%;height:100%;
   transform-style:preserve-3d;
-  transition:transform .75s cubic-bezier(.3,1.25,.5,1);
+  transition:transform 1.05s cubic-bezier(.3,1.15,.5,1) .12s;
 }
 .giro.virado .giro__int{transform:rotateY(180deg)}
 @media (hover:hover) and (pointer:fine){
-  .giro:hover .giro__int{transform:rotateY(180deg)}
+  .giro:hover .giro__int{transform:rotateY(180deg);transition-delay:.35s}
 }
 .giro:focus-visible{outline:3px solid var(--terra);outline-offset:4px}
 
@@ -515,6 +515,10 @@ section{position:relative}
 .mais[open]>div>p{padding-bottom:22px}
 
 .uro__cab{max-width:760px}
+.uro__cab h2 em{
+  padding-bottom:.12em;
+  background:url("data:image/svg+xml;utf8,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 300 14' preserveAspectRatio='none'><path d='M3 9C60 3 120 3 170 6S260 11 297 5' fill='none' stroke='%23F2A81D' stroke-width='4.5' stroke-linecap='round'/></svg>") left bottom/100% .32em no-repeat;
+}
 /* Etapas: um caminho só, sem caixas. O fio pontilhado passa pelo centro dos círculos */
 .etapas{
   list-style:none;margin:clamp(36px,5vw,56px) 0 0;padding:0;position:relative;
@@ -708,7 +712,7 @@ section{position:relative}
   .servicos li:nth-child(2){right:-6%}
   .servicos li:nth-child(3){left:-4%}
   .servicos li:nth-child(4){right:-2%}
-  .gota{border-radius:32px 32px 0 0;margin-top:-32px}
+  .gota{border-radius:32px;margin-inline:0}
   .gota__txt{order:-1}
   .estrada--larga{display:none}
   .estrada--estreita{display:block}

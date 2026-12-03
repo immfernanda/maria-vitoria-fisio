@@ -55,7 +55,7 @@ O site fica em `https://<usuario>.github.io/<repositorio>/`.
   texto sempre lido da esquerda para a direita. Para mudar os sinais, editar a lista em
   `tools/estrada.py`, rodar `python3 tools/estrada.py` e colar os dois SVGs no lugar dos atuais.
 - **Conheça o Gota**: seção antes dos sinais dizendo por que o app surgiu, com o botão "Experimente o Gota" (trocar o link em `EDITAR`).
-- **Uroterapia e Nefrokids**: uma seção só. As quatro etapas formam um caminho sem caixas e o bloco amarelo da Nefrokids fecha a seção como prova.
+- **Ordem da página (a história)**: topo, sinais, o que eu trato, uroterapia, Gota (a uroterapia continua em casa), quem sou, dúvidas e contato. A Nefrokids aparece na formação, em "Quem sou".
 - **Cartões que viram** em "O que eu trato": no computador viram com o mouse, no celular com
   toque e viram carrossel de arrastar. As ilustrações seguem o traço das bexigas do Gota (contorno vinho, cores chapadas, rostinho de olhos fechados); são SVG dentro do `index.html` ou imagens do app; para usar
   foto de banco de imagem, trocar o `<svg class="giro__arte">` por `<img class="giro__arte" src="..." alt="">`.

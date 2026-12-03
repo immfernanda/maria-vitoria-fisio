@@ -15,7 +15,8 @@ assets/
     maria-vitoria-hero.jpg      (foto original do topo)
     maria-vitoria-recorte.webp  (a mesma foto sem o fundo branco, usada no topo)
     gota.webp, gota-acenando.webp, gota-triste.webp  (o Gota, mascote do app, na seção "Conheça o Gota")
-    gota-bexiga.webp, gota-bexiga-cheia.webp         (bexigas do app Gota, nos cartões)
+    gota-bexiga.webp, gota-bexiga-cheia.webp         (bexigas do app Gota; a cheia vai no cartão de incontinência)
+    card-enurese.webp, card-infeccao.webp            (bexiga do Gota dormindo e doente, montadas para os cartões)
 tools/estrada.py                (gera o caminho ondulado dos sinais)
     maria-vitoria-retrato.jpg   (Quem sou)
     coluna.webp                 (desenho da coluna, fonte da máscara embutida no CSS)
@@ -53,7 +54,8 @@ O site fica em `https://<usuario>.github.io/<repositorio>/`.
 - **Estrada dos sinais**: um caminho ondulado que vai e volta como o intestino, centralizado, com o
   texto sempre lido da esquerda para a direita. Para mudar os sinais, editar a lista em
   `tools/estrada.py`, rodar `python3 tools/estrada.py` e colar os dois SVGs no lugar dos atuais.
-- **Conheça o Gota**: seção antes dos sinais explicando o app. Mostra o Gota tristinho, normal e herói.
+- **Conheça o Gota**: seção antes dos sinais dizendo por que o app surgiu, com o botão "Experimente o Gota" (trocar o link em `EDITAR`).
+- **Uroterapia e Nefrokids**: uma seção só. As quatro etapas formam um caminho sem caixas e o bloco amarelo da Nefrokids fecha a seção como prova.
 - **Cartões que viram** em "O que eu trato": no computador viram com o mouse, no celular com
   toque e viram carrossel de arrastar. As ilustrações seguem o traço das bexigas do Gota (contorno vinho, cores chapadas, rostinho de olhos fechados); são SVG dentro do `index.html` ou imagens do app; para usar
   foto de banco de imagem, trocar o `<svg class="giro__arte">` por `<img class="giro__arte" src="..." alt="">`.

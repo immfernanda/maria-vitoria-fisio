@@ -67,7 +67,7 @@
   }
 
   /* ---- Cartões que viram ----
-     No mouse viram no hover (CSS). No toque e no teclado, viram com clique, Enter ou espaço. */
+     No mouse viram no hover depois de um instante (CSS) e também com clique, que deixa o cartão virado. No toque e no teclado, viram com clique, Enter ou espaço. */
   document.querySelectorAll('.giro').forEach(function (cartao) {
     /* O desenho da frente se repete, apagado, atrás do texto do verso */
     var arte = cartao.querySelector('.giro__arte');
@@ -84,7 +84,6 @@
     cartao.setAttribute('role', 'button');
     cartao.setAttribute('aria-pressed', 'false');
     cartao.addEventListener('click', function () {
-      if (window.matchMedia('(hover: hover) and (pointer: fine)').matches) return;
       vira();
     });
     cartao.addEventListener('keydown', function (e) {
